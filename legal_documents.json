@@ -167171,10 +167171,175 @@
       "linhVuc": [
         "Giao dịch liên kết"
       ]
+    },
+    {
+      "soHieu": "435/2026/NĐ-CP",
+      "loaiVanBan": "Nghị định",
+      "coQuanBanHanh": "Chính phủ",
+      "nguoiKy": "Phạm Gia Túc",
+      "ngayBanHanh": "05/12/2026",
+      "ngayHieuLuc": "01/02/2027",
+      "tinhTrangHieuLuc": "chua_co_hieu_luc",
+      "tinhTrangGhiChu": "Chưa có hiệu lực",
+      "tenVanBan": "Nghị định 435/2026/NĐ-CP sửa đổi Nghị định 130/2024/NĐ-CP thu phí sử dụng đường bộ cao tốc mới nhất",
+      "xacMinh": true,
+      "nguon": {
+        "trangNguon": "thuvienphapluat.vn",
+        "url": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Nghi-dinh-435-2026-ND-CP-sua-doi-Nghi-dinh-130-2024-ND-CP-thu-phi-su-dung-duong-bo-cao-toc-737113.aspx"
+      },
+      "noiDung": {
+        "chuong": [
+          {
+            "so": null,
+            "tieuDe": "",
+            "dieu": [
+              {
+                "so": "1",
+                "tieuDe": "Sửa đổi, bổ sung Điều 3",
+                "text": "\"",
+                "khoan": []
+              },
+              {
+                "so": "3",
+                "tieuDe": "Điều kiện thực hiện việc thu phí sử dụng đường bộ cao tốc",
+                "text": "Đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác được triển khai thu phí gồm:",
+                "khoan": [
+                  {
+                    "so": "1",
+                    "text": "Đường bộ cao tốc đáp ứng các điều kiện sau:",
+                    "diem": [
+                      {
+                        "kyHieu": "a",
+                        "text": "Được thiết kế, đầu tư xây dựng theo quy chuẩn, tiêu chuẩn kỹ thuật về đường cao tốc và các quy chuẩn, tiêu chuẩn kỹ thuật khác có liên quan;"
+                      },
+                      {
+                        "kyHieu": "b",
+                        "text": "Có hệ thống thiết bị lắp đặt tại các điểm thu được kết nối liên thông với Hệ thống điều hành và trung tâm dữ liệu thanh toán tiền phí sử dụng đường bộ cao tốc do Bộ Xây dựng đầu tư, tổ chức quản lý, vận hành, khai thác;"
+                      },
+                      {
+                        "kyHieu": "c",
+                        "text": "Hoàn thành bàn giao, đưa vào khai thác theo quy định của Luật Đường bộ, quy định của pháp luật về xây dựng và quy định khác của pháp luật có liên quan;"
+                      },
+                      {
+                        "kyHieu": "d",
+                        "text": "Có Đề án khai thác tài sản được người có thẩm quyền phê duyệt theo quy định của pháp luật về quản lý, sử dụng tài sản công."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "2",
+                    "text": "Đường bộ cao tốc đã được quyết định chủ trương đầu tư trước ngày Luật Đường bộ có hiệu lực thi hành, khi đưa vào khai thác mà chưa đáp ứng quy định tại khoản 1 Điều 45, khoản 2 Điều 47 của Luật Đường bộ thì việc thu phí sẽ được triển khai thực hiện sau khi hoàn thành việc xây dựng, lắp đặt hạ tầng trạm thu phí, thiết bị phục vụ việc thu phí; đường ra, đường vào, bãi đỗ xe, khu vực vệ sinh, không gian nghỉ ngơi của trạm dừng nghỉ; cơ sở hạ tầng kỹ thuật, thiết bị công nghệ để quản lý, điều hành giao thông; có Đề án khai thác tài sản được người có thẩm quyền phê duyệt theo quy định của pháp luật về quản lý, sử dụng tài sản công.\".",
+                    "diem": []
+                  }
+                ]
+              },
+              {
+                "so": "2",
+                "tieuDe": "Sửa đổi, bổ sung Điều 10",
+                "text": "\"",
+                "khoan": []
+              },
+              {
+                "so": "10",
+                "tieuDe": "Quản lý và sử dụng phí sử dụng đường bộ cao tốc đối với phương tiện lưu thông trên tuyến đường bộ cao tốc thuộc phạm vi quản lý của Bộ Xây dựng trong trường hợp cơ quan quản lý đường bộ trực tiếp tổ chức khai thác tài sản kết cấu hạ tầng giao thông đường bộ cao tốc",
+                "text": "",
+                "khoan": [
+                  {
+                    "so": "1",
+                    "text": "Cơ quan quản lý thu mở tài khoản phí chờ nộp ngân sách tại Kho bạc Nhà nước để quản lý phí sử dụng đường bộ cao tốc.",
+                    "diem": []
+                  },
+                  {
+                    "so": "2",
+                    "text": "Toàn bộ phí sử dụng đường bộ cao tốc thu được phải nộp vào ngân sách nhà nước, cụ thể:",
+                    "diem": [
+                      {
+                        "kyHieu": "a",
+                        "text": "Nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ chuyển toàn bộ số tiền phí sử dụng đường bộ thu được vào tài khoản phí chờ nộp ngân sách nhà nước của cơ quan quản lý thu mở tại Kho bạc Nhà nước. Thời hạn chuyển tiền không quá 48 giờ kể từ thời điểm chốt số liệu theo quy định tại Nghị định số 119/2024/NĐ-CP ngày 30 tháng 9 năm 2024 của Chính phủ; trong đó, số tiền đã phát sinh trên tài khoản nhận tiền phí của nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ phải được chuyển trong thời hạn không quá 24 giờ kể từ thời điểm chốt số liệu. Trường hợp hệ thống ngân hàng nghỉ làm việc vào ngày lễ, ngày nghỉ, dẫn đến không thể thực hiện việc chuyển tiền, nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ thực hiện chuyển tiền vào ngày làm việc tiếp theo. Trong trường hợp giao dịch chuyển tiền bị gián đoạn do sự cố kỹ thuật của hệ thống thanh toán, hệ thống ngân hàng hoặc sự kiện bất khả kháng theo quy định của pháp luật, thời gian xử lý sự cố không tính vào thời hạn hoàn thành giao dịch. Nhà cung cấp dịch vụ thanh toán tiền sử dụng đường bộ có trách nhiệm thông báo bằng văn bản hoặc thư điện tử cho cơ quan quản lý thu về nguyên nhân gián đoạn và thời gian dự kiến khắc phục, đồng thời lập biên bản hoặc nhật ký hệ thống để xác nhận sự kiện gián đoạn và thực hiện lệnh chuyển tiền ngay sau khi sự cố được khắc phục;"
+                      },
+                      {
+                        "kyHieu": "b",
+                        "text": "Trên cơ sở đối soát số liệu thu phí hàng tháng, cơ quan quản lý thu nộp toàn bộ số tiền thu phí sử dụng đường bộ cao tốc thu được vào ngân sách nhà nước. Thời gian chuyển tiền không quá ngày 20 của tháng tiếp theo và chi tiết theo mục lục ngân sách nhà nước hiện hành."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "3",
+                    "text": "Đối với các tuyến đường bộ cao tốc do ngân sách trung ương và ngân sách địa phương hợp vốn đầu tư được chuyển giao cho Bộ Xây dựng quản lý, vận hành, khai thác, toàn bộ phí sử dụng đường bộ cao tốc được nộp vào ngân sách trung ương. Việc quản lý, phân chia sử dụng khoản thu thực hiện theo quy định của pháp luật về ngân sách nhà nước.\".",
+                    "diem": []
+                  }
+                ]
+              },
+              {
+                "so": "3",
+                "tieuDe": "Thay thế một số cụm từ",
+                "text": "",
+                "khoan": [
+                  {
+                    "so": "1",
+                    "text": "Thay thế cụm \"mức phí\" bằng cụm từ \"mức thu phí\" tại",
+                    "diem": []
+                  }
+                ]
+              },
+              {
+                "so": "9",
+                "tieuDe": "2.",
+                "text": "Thay thế cụm từ \"Bộ Giao thông vận tải\" bằng cụm từ \"Bộ Xây dựng\" tại khoản 2 Điều 1; Điều 9; khoản 6, khoản 7",
+                "khoan": []
+              },
+              {
+                "so": "12",
+                "tieuDe": "",
+                "text": "",
+                "khoan": []
+              },
+              {
+                "so": "4",
+                "tieuDe": "Điều khoản thi hành",
+                "text": "",
+                "khoan": [
+                  {
+                    "so": "1",
+                    "text": "Nghị định này có hiệu lực thi hành từ ngày 01 tháng 02 năm 2027.",
+                    "diem": []
+                  },
+                  {
+                    "so": "2",
+                    "text": "Đối với các tuyến đường bộ cao tốc được cơ quan có thẩm quyền phê duyệt tổ chức thu phí theo pháp luật về quản lý, sử dụng tài sản công phát sinh sau ngày Nghị định này có hiệu lực, cơ quan có thẩm quyền ký kết hợp đồng tổ chức đàm phán với đơn vị vận hành Hệ thống điều hành và trung tâm dữ liệu thanh toán phí sử dụng đường bộ cao tốc để mở rộng phạm vi cung cấp dịch vụ các tuyến đường bộ cao tốc phát sinh và điều chỉnh hợp đồng.",
+                    "diem": []
+                  },
+                  {
+                    "so": "3",
+                    "text": "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./. Nơi nhận: - Ban Bí thư Trung ương Đảng; - Thủ tướng, các Phó Thủ tướng Chính phủ; - Các bộ, cơ quan ngang bộ; - HĐND, UBND các tỉnh, thành phố; - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Tổng Bí thư; - Văn phòng Chủ tịch nước; - Hội đồng Dân tộc và các Ủy ban của Quốc hội; - Văn phòng Quốc hội; - Tòa án nhân dân tối cao; - Viện kiểm sát nhân dân tối cao; - Kiểm toán nhà nước; - Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam; - Cơ quan trung ương của các tổ chức chính trị - xã hội; - VPCP: BTCN, các PCN, Trợ lý TTg, các Vụ, Cục, Công báo; - Lưu: VT, CN. pvc TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Gia Túc",
+                    "diem": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "noiDungDayDu": true,
+      "quanHeHieuLuc": [],
+      "linhVuc": [
+        "Thuế GTGT"
+      ]
+    },
+    {
+      "soHieu": "33/2026/QH",
+      "xacMinh": false,
+      "nguon": {
+        "trangNguon": "thuvienphapluat.vn",
+        "lyDoChuaXacMinh": "no search result matched số hiệu '33/2026/QH' (20 candidates seen)"
+      },
+      "linhVuc": [
+        "Thuế TNDN"
+      ]
     }
   ],
   "rebuiltAt": "2026-10-01T10:20:42",
   "lastBackfill": "2026-12-07T13:04:23",
   "publishCheck": "2026-10-03T10:33:22",
-  "lastDailyUpdate": "2026-11-28T08:00:13"
+  "lastDailyUpdate": "2026-12-08T08:00:21"
 }
