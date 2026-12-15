@@ -167336,10 +167336,35 @@
       "linhVuc": [
         "Thuế TNDN"
       ]
+    },
+    {
+      "soHieu": "177/2026/TT-BTC",
+      "loaiVanBan": "Thông tư",
+      "coQuanBanHanh": "Bộ Tài chính",
+      "nguoiKy": "Cao Anh Tuấn",
+      "ngayBanHanh": "10/12/2026",
+      "ngayHieuLuc": "01/02/2027",
+      "tinhTrangHieuLuc": "chua_co_hieu_luc",
+      "tinhTrangGhiChu": "Chưa có hiệu lực",
+      "tenVanBan": "Thông tư 177/2026/TT-BTC sửa đổi Thông tư và bãi bỏ một số Thông tư quy định về phí lệ phí mới nhất",
+      "xacMinh": true,
+      "nguon": {
+        "trangNguon": "thuvienphapluat.vn",
+        "url": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Thong-tu-177-2026-TT-BTC-sua-doi-Thong-tu-va-bai-bo-mot-so-Thong-tu-quy-dinh-ve-phi-le-phi-738308.aspx"
+      },
+      "noiDung": {
+        "chuong": [],
+        "raw": "Thông tư 177/2026/TT-BTC ngày 10/12/2026 về sửa đổi, bổ sung một số điều của một số Thông tư và bãi bỏ một số Thông tư của Bộ trưởng Bộ Tài chính quy định về phí, lệ phí Văn bản này đang cập nhật Nội dung => Bạn vui lòng \"Tải về\" để xem.Tải về Hoặc Nhận thông báo qua Email khi văn bản có nội dung"
+      },
+      "noiDungDayDu": true,
+      "quanHeHieuLuc": [],
+      "linhVuc": [
+        "Thuế GTGT"
+      ]
     }
   ],
   "rebuiltAt": "2026-10-01T10:20:42",
   "lastBackfill": "2026-12-07T13:04:23",
   "publishCheck": "2026-10-03T10:33:22",
-  "lastDailyUpdate": "2026-12-08T08:00:21"
+  "lastDailyUpdate": "2026-12-15T08:59:00"
 }
