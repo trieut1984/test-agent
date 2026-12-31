@@ -168204,10 +168204,1149 @@
       "linhVuc": [
         "Thuế GTGT"
       ]
+    },
+    {
+      "soHieu": "192/2026/TT-BTC",
+      "loaiVanBan": "Thông tư",
+      "coQuanBanHanh": "Bộ Tài chính",
+      "nguoiKy": "Nguyễn Đức Chi",
+      "ngayBanHanh": "25/12/2026",
+      "ngayHieuLuc": "07/02/2027",
+      "tinhTrangHieuLuc": "chua_co_hieu_luc",
+      "tinhTrangGhiChu": "Chưa có hiệu lực",
+      "tenVanBan": "Thông tư 192/2026/TT-BTC thủ tục thu nộp bảo lãnh tiền thuế hàng hóa xuất nhập khẩu quá cảnh mới nhất",
+      "xacMinh": true,
+      "nguon": {
+        "trangNguon": "thuvienphapluat.vn",
+        "url": "https://thuvienphapluat.vn/van-ban/Xuat-nhap-khau/Thong-tu-192-2026-TT-BTC-thu-tuc-thu-nop-bao-lanh-tien-thue-hang-hoa-xuat-nhap-khau-qua-canh-729414.aspx"
+      },
+      "noiDung": {
+        "chuong": [
+          {
+            "so": "I",
+            "tieuDe": "QUY ĐỊNH CHUNG",
+            "dieu": [
+              {
+                "so": "1",
+                "tieuDe": "Phạm vi điều chỉnh",
+                "text": "Thông tư này quy định các nội dung sau:",
+                "khoan": [
+                  {
+                    "so": "1",
+                    "text": "Quy định chi tiết các điều, khoản, nội dung được giao tại Luật Quản lý thuế số 108/2025/QH15 gồm:",
+                    "diem": [
+                      {
+                        "kyHieu": "a",
+                        "text": "Khoản 2, khoản 4 Điều 14 về nộp tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt và khoản 9 Điều 14 về việc tra soát và xử lý chứng từ nộp tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt;"
+                      },
+                      {
+                        "kyHieu": "b",
+                        "text": "Khoản 3 Điều 37 về thủ tục tra soát, điều chỉnh thông tin, xác nhận hoàn thành nghĩa vụ nộp thuế."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "2",
+                    "text": "Quy định chi tiết các điều, khoản, nội dung được giao tại Nghị định số 252/2026/NĐ-CP của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý thuế, gồm:",
+                    "diem": [
+                      {
+                        "kyHieu": "a",
+                        "text": "Khoản 7 Điều 54 về hướng dẫn khoản 4, khoản 5 Điều 54 khi hệ thống thông tin quản lý thuế phát sinh sự cố kỹ thuật, hệ thống thông tin của cơ quan nhà nước có thẩm quyền, các ngân hàng, tổ chức cung ứng dịch vụ trung gian thanh toán phát sinh sự cố kỹ thuật;"
+                      },
+                      {
+                        "kyHieu": "b",
+                        "text": "Khoản 7 Điều 55 về thủ tục kết nối, chia sẻ thông tin, từ chối hoặc tạm ngừng kết nối, chia sẻ thông tin giữa cơ quan hải quan với tổ chức tín dụng, chi nhánh ngân hàng nước ngoài, tổ chức cung ứng dịch vụ thanh toán, tổ chức cung ứng dịch vụ trung gian thanh toán, tổ chức khác;"
+                      },
+                      {
+                        "kyHieu": "c",
+                        "text": "Khoản 1 Điều 61 về hướng dẫn đối với trường hợp có sai, sót cần điều chỉnh và tra soát giữa các bên trong quá trình truyền nhận thông tin thu nộp ngân sách nhà nước."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "3",
+                    "text": "Bảo lãnh tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt đối với hàng hóa xuất khẩu, nhập khẩu.",
+                    "diem": []
+                  }
+                ]
+              },
+              {
+                "so": "2",
+                "tieuDe": "Đối tượng áp dụng",
+                "text": "",
+                "khoan": [
+                  {
+                    "so": "1",
+                    "text": "Người nộp thuế theo quy định tại Điều 2 Luật số 108/2025/QH15, Điều 3 Luật Thuế xuất khẩu, thuế nhập khẩu số 107/2016/QH13.",
+                    "diem": []
+                  },
+                  {
+                    "so": "2",
+                    "text": "Cơ quan hải quan theo quy định tại điểm b khoản 2 Điều 2 Nghị định số 252/2026/NĐ-CP.",
+                    "diem": []
+                  },
+                  {
+                    "so": "3",
+                    "text": "Kho bạc Nhà nước các cấp.",
+                    "diem": []
+                  },
+                  {
+                    "so": "4",
+                    "text": "Tổ chức tín dụng, chi nhánh ngân hàng nước ngoài, tổ chức cung ứng dịch vụ thanh toán, tổ chức cung ứng dịch vụ trung gian thanh toán, tổ chức dịch vụ khác theo quy định tại khoản 2 Điều 14 Luật số 108/2025/QH15, Điều 61 Nghị định số 252/2026/NĐ-CP.",
+                    "diem": []
+                  },
+                  {
+                    "so": "5",
+                    "text": "Cơ quan, tổ chức, cá nhân khác có liên quan giao dịch trong lĩnh vực thuế đối với hàng hóa xuất khẩu, nhập khẩu, quá cảnh và phương tiện vận tải xuất cảnh, nhập cảnh, quá cảnh quy định tại Thông tư này.",
+                    "diem": []
+                  }
+                ]
+              },
+              {
+                "so": "3",
+                "tieuDe": "Giải thích từ ngữ",
+                "text": "Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau: 1. “Bảo lãnh khoản nộp ngân sách nhà nước bằng phương thức điện tử”: là hình thức phát hành thư bảo lãnh của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài về tiền thuế phải nộp, tiền chậm nộp, tiền phạt, các khoản thu khác thuộc ngân sách nhà nước bằng phương thức truyền nhận thông điệp dữ liệu bảo lãnh tiền thuế thông qua Cổng thanh toán điện tử hải quan (sau đây gọi là bảo lãnh thuế điện tử). 2. “Nộp thuế bằng phương thức điện tử” (sau đây gọi là nộp thuế điện tử): gồm nộp tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt đối với hàng hóa xuất khẩu, nhập khẩu, quá cảnh, phương tiện vận tải xuất cảnh, nhập cảnh, quá cảnh bằng phương thức điện tử. 3. “Cổng thanh toán điện tử hải quan”: là hệ thống kết nối, trao đổi, đối chiếu và cung cấp thông tin điện tử để phục vụ công tác thu, nộp thuế, bảo lãnh thuế giữa người nộp thuế, cơ quan hải quan, Kho bạc Nhà nước, tổ chức tín dụng, chi nhánh ngân hàng nước ngoài, tổ chức cung ứng dịch vụ thanh toán, tổ chức cung ứng dịch vụ trung gian thanh toán, tổ chức dịch vụ khác. 4. “Cổng thông tin điện tử hải quan”: là cổng thông tin tích hợp giữa các hệ thống thông tin, ứng dụng và các dịch vụ liên quan đến hoạt động nghiệp vụ hải quan. 5. “Hệ thống kế toán thuế tập trung”: là chương trình ứng dụng quản lý kế toán nghiệp vụ thuế và thu khác đối với hàng hóa xuất khẩu, nhập khẩu của cơ quan hải quan. 6. “Tổ chức phối hợp thu với cơ quan hải quan”: là tổ chức tín dụng, chi nhánh ngân hàng nước ngoài, tổ chức cung ứng dịch vụ thanh toán, tổ chức cung ứng dịch vụ trung gian thanh toán, tổ chức dịch vụ khác đã tham gia kết nối với Cổng thanh toán điện tử hải quan về thu, nộp thuế, bảo lãnh thuế (sau đây gọi là “tổ chức phối hợp thu”). 7. “Tổ chức chưa phối hợp thu với cơ quan hải quan”: là tổ chức tín dụng, chi nhánh ngân hàng nước ngoài, tổ chức cung ứng dịch vụ thanh toán, tổ chức cung ứng dịch vụ trung gian thanh toán, tổ chức dịch vụ khác chưa tham gia kết nối với Cổng thanh toán điện tử hải quan về thu, nộp thuế điện tử, bảo lãnh thuế điện tử (sau đây gọi là “tổ chức chưa phối hợp thu”). 8. “Cổng trao đổi thông tin của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài, tổ chức cung ứng dịch vụ thanh toán, tổ chức cung ứng dịch vụ trung gian thanh toán, tổ chức dịch vụ khác”: là hệ thống kết nối, trao đổi thông tin, dữ liệu điện tử giữa tổ chức tín dụng, chi nhánh ngân hàng nước ngoài, tổ chức cung ứng dịch vụ thanh toán, tổ chức cung ứng dịch vụ trung gian thanh toán, tổ chức dịch vụ khác với Cổng thanh toán điện tử hải quan để thực hiện thu, nộp thuế, bảo lãnh thuế, trao đổi các thông tin điện tử về người nộp thuế theo quy định của Luật số 108/2025/QH15. 9. “Mã ngân hàng sử dụng trong các hoạt động nghiệp vụ về giao dịch điện tử trong lĩnh vực thuế”: là một dãy ký tự do Ngân hàng Nhà nước cấp theo quy định về hệ thống mã ngân hàng dùng trong hoạt động, nghiệp vụ ngân hàng. 10. “Thời điểm đối chiếu” (cut-off time): là thời điểm được quy định làm căn cứ đối chiếu số thu ngân sách nhà nước trong ngày giữa cơ quan hải quan và tổ chức tín dụng, chi nhánh ngân hàng nước ngoài, tổ chức cung ứng dịch vụ thanh toán, tổ chức cung ứng dịch vụ trung gian thanh toán, tổ chức dịch vụ khác. 11. “Ngân hàng ủy nhiệm thu”: là ngân hàng đã ký thỏa thuận về phối hợp thu ngân sách nhà nước với Kho bạc Nhà nước và có tài khoản của Kho bạc Nhà nước mở tại ngân hàng đó.",
+                "khoan": []
+              },
+              {
+                "so": "4",
+                "tieuDe": "Nguyên tắc thu, nộp, bảo lãnh tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt đối với hàng hóa xuất khẩu, nhập khẩu, quá cảnh, phương tiện vận tải xuất cảnh, nhập cảnh, quá cảnh",
+                "text": "",
+                "khoan": [
+                  {
+                    "so": "1",
+                    "text": "Người nộp thuế thực hiện nộp thuế điện tử trên Cổng thanh toán điện tử hải quan phải có khả năng truy cập và sử dụng mạng Internet, có địa chỉ thư điện tử và có chữ ký số theo quy định tại Điều 6 Thông tư này.",
+                    "diem": []
+                  },
+                  {
+                    "so": "2",
+                    "text": "Người nộp thuế nộp, bảo lãnh thuế thông qua một trong các kênh sau:",
+                    "diem": [
+                      {
+                        "kyHieu": "a",
+                        "text": "Cổng thanh toán điện tử hải quan hoặc phần mềm, công cụ hỗ trợ do cơ quan hải quan cung cấp thông qua Cổng thanh toán điện tử hải quan;"
+                      },
+                      {
+                        "kyHieu": "b",
+                        "text": "Dịch vụ thanh toán điện tử của tổ chức phối hợp thu, tổ chức chưa phối hợp thu."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "3",
+                    "text": "Người nộp thuế nộp tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt trực tiếp tại tổ chức phối hợp thu, tổ chức chưa phối hợp thu, Kho bạc Nhà nước, cơ quan hải quan theo quy định tại Điều 8, Điều 9, Điều 10, Điều 11 và Điều 12 Thông tư này.",
+                    "diem": []
+                  },
+                  {
+                    "so": "4",
+                    "text": "Người nộp thuế có bảo lãnh tiền thuế phải nộp, tiền chậm nộp, tiền phạt và các khoản thu khác thuộc ngân sách nhà nước thực hiện theo quy định tại Điều 14 Thông tư này.",
+                    "diem": []
+                  },
+                  {
+                    "so": "5",
+                    "text": "Cơ quan hải quan xây dựng, quản lý, vận hành hệ thống tiếp nhận và xử lý dữ liệu thuế đối với hàng hóa xuất khẩu, nhập khẩu, quá cảnh và phương tiện vận tải xuất cảnh, nhập cảnh, quá cảnh bảo đảm an ninh, an toàn, bảo mật và liên tục.",
+                    "diem": []
+                  },
+                  {
+                    "so": "6",
+                    "text": "Tổ chức, cá nhân khi tham gia trao đổi thông tin về thu, nộp, bảo lãnh tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt đối với hàng hóa xuất khẩu, nhập khẩu, quá cảnh, phương tiện vận tải xuất cảnh, nhập cảnh, quá cảnh phải bảo mật thông tin người nộp thuế theo quy định tại Điều 7 Luật số 108/2025/QH15 và khoản 4 Điều 55 Nghị định số 252/2026/NĐ-CP.",
+                    "diem": []
+                  }
+                ]
+              },
+              {
+                "so": "5",
+                "tieuDe": "Chứng từ thu, nộp, bảo lãnh tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt",
+                "text": "",
+                "khoan": [
+                  {
+                    "so": "1",
+                    "text": "Các loại chứng từ:",
+                    "diem": [
+                      {
+                        "kyHieu": "a",
+                        "text": "Chứng từ nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt là chứng từ nộp ngân sách nhà nước theo quy định tại Nghị định số 347/2025/NĐ-CP của Chính phủ quy định về thủ tục hành chính thuộc lĩnh vực Kho bạc Nhà nước, Nghị định số 254/2026/NĐ-CP của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật số 108/2025/QH15 về hóa đơn điện tử, chứng từ điện tử. Bảng kê, giấy nộp tiền được sử dụng để nộp tiền thuế cho một hoặc nhiều tờ khai hải quan; bảng kê, giấy nộp tiền được sử dụng để nộp phí, lệ phí cho một hoặc nhiều hồ sơ lô hàng;"
+                      },
+                      {
+                        "kyHieu": "b",
+                        "text": "Thư bảo lãnh thuế điện tử do tổ chức tín dụng, chi nhánh ngân hàng nước ngoài phát hành gửi đến Cổng thanh toán điện tử hải quan;"
+                      },
+                      {
+                        "kyHieu": "c",
+                        "text": "Thông tin nộp thuế bao gồm thông tin trên chứng từ nộp ngân sách nhà nước quy định tại điểm a khoản này và thông tin hỗ trợ người nộp thuế trong việc xác định nghĩa vụ thuế, phục vụ truyền nhận giữa hệ thống của các bên liên quan. Thông tin hỗ trợ gồm mã định danh khoản phải nộp (ID), số tham chiếu, nơi lập chứng từ nộp thuế theo quy định tại khoản 2 Điều này. Mã định danh khoản phải nộp và số tham chiếu được quy định như sau: c.1) Mã định danh khoản phải nộp (ID): được truy vấn qua Hệ thống xử lý dữ liệu điện tử hải quan. Trường hợp nộp cho khoản thuế, khoản thu khác, tiền chậm nộp, tiền phạt phải nộp đã được cơ quan hải quan cung cấp mã định danh khoản phải nộp thì chứng từ nộp thuế phải thể hiện mã định danh khoản phải nộp (ID); c.2) Số tham chiếu: là một dãy ký tự do hệ thống thanh toán nơi người nộp thuế lập chứng từ nộp thuế tự động tạo bảo đảm tính duy nhất theo từng đơn vị nơi người nộp thuế tạo lập chứng từ nộp thuế và không thay đổi trong suốt quá trình truyền nhận giữa các hệ thống."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "2",
+                    "text": "Lập chứng từ a) Người nộp thuế lập chứng từ nộp thuế theo phương thức điện tử thông qua Cổng thanh toán điện tử hải quan hoặc kênh thanh toán điện tử của tổ chức phối hợp thu, tổ chức chưa phối hợp thu;",
+                    "diem": [
+                      {
+                        "kyHieu": "b",
+                        "text": "Người nộp thuế lập chứng từ nộp thuế trực tiếp tại Kho bạc Nhà nước tổ chức phối hợp thu, tổ chức chưa phối hợp thu;"
+                      },
+                      {
+                        "kyHieu": "c",
+                        "text": "Cơ quan hải quan thu thuế, khoản thu khác, tiền chậm nộp, tiền phạt phải lập chứng từ, biên lai giao cho người nộp thuế."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "3",
+                    "text": "Trình tự nộp thuế thực hiện theo quy định về trình tự nộp ngân sách nhà nước tại Điều 4 Nghị định số 347/2025/NĐ-CP và từ Điều 7 đến Điều 12 Thông tư này.",
+                    "diem": []
+                  },
+                  {
+                    "so": "4",
+                    "text": "Chứng từ điện tử theo quy định tại Thông tư này có giá trị như chứng từ bằng giấy.",
+                    "diem": []
+                  },
+                  {
+                    "so": "5",
+                    "text": "Lưu trữ chứng từ thực hiện theo quy định của pháp luật về giao dịch điện tử pháp luật về lưu trữ, pháp luật về kế toán và pháp luật về quản lý thuế.",
+                    "diem": []
+                  }
+                ]
+              },
+              {
+                "so": "6",
+                "tieuDe": "Chữ ký số giao dịch nộp thuế điện tử trong lĩnh vực thuế đối với hàng hóa xuất khẩu, nhập khẩu, quá cảnh và phương tiện vận tải xuất cảnh, nhập cảnh, quá cảnh",
+                "text": "",
+                "khoan": [
+                  {
+                    "so": "1",
+                    "text": "Khi thực hiện giao dịch nộp thuế điện tử trong lĩnh vực thuế, người nộp thuế phải sử dụng chữ ký số đang còn hiệu lực theo quy định của pháp luật về giao dịch điện tử để ký các chứng từ điện tử, trừ các trường hợp sau:",
+                    "diem": [
+                      {
+                        "kyHieu": "a",
+                        "text": "Người nộp thuế là cá nhân chưa được cấp chữ ký số;"
+                      },
+                      {
+                        "kyHieu": "b",
+                        "text": "Người nộp thuế lựa chọn phương thức nộp thuế điện tử quy định tại điểm b khoản 2 Điều 4 Thông tư này thực hiện theo quy định của pháp luật về thanh toán không dùng tiền mặt."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "2",
+                    "text": "Người nộp thuế đăng ký chữ ký số với cơ quan hải quan theo quy định pháp luật về giao dịch điện tử, pháp luật về quản lý thuế để thực hiện nộp thuế điện tử trên Cổng thanh toán điện tử hải quan.",
+                    "diem": []
+                  },
+                  {
+                    "so": "3",
+                    "text": "Khi có thay đổi thông tin đã đăng ký với cơ quan hải quan, người nộp thuế thực hiện khai thay đổi thông tin trên Cổng thanh toán điện tử hải quan hoặc gửi thông tin thay đổi đến cơ quan hải quan để cập nhật thông tin trên hệ thống theo quy định tại Điều 5 Thông tư số 38/2015/TT-BTC của Bộ trưởng Bộ Tài chính quy định về thủ tục hải quan; kiểm tra, giám sát hải quan; thuế xuất khẩu, thuế nhập khẩu và quản lý thuế đối với hàng hoá xuất khẩu, nhập khẩu. Chương II THU, NỘP NGÂN SÁCH NHÀ NƯỚC, BẢO LÃNH THUẾ ĐỐI VỚI HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU, QUÁ CẢNH VÀ PHƯƠNG TIỆN VẬN TẢI XUẤT CẢNH, NHẬP CẢNH, QUÁ CẢNH DO CƠ QUAN HẢI QUAN QUẢN LÝ Mục 1. THU, NỘP NGÂN SÁCH NHÀ NƯỚC, BẢO LÃNH THUẾ",
+                    "diem": []
+                  }
+                ]
+              },
+              {
+                "so": "7",
+                "tieuDe": "Nộp thuế điện tử qua Cổng thanh toán điện tử hải quan",
+                "text": "",
+                "khoan": [
+                  {
+                    "so": "1",
+                    "text": "Người nộp thuế thực hiện lập chứng từ nộp ngân sách nhà nước a) Người nộp thuế truy cập vào Cổng thanh toán điện tử hải quan tra cứu thông tin khoản phải nộp và lựa chọn khoản nộp ngân sách nhà nước, hệ thống hỗ trợ lập giấy nộp tiền vào ngân sách nhà nước theo Mẫu số 01 hoặc Mẫu số 02 tại Phụ lục ban hành kèm theo Nghị định số 347/2025/NĐ-CP. Người nộp thuế kiểm tra thông tin trên chứng từ nộp ngân sách nhà nước, lựa chọn tổ chức phối hợp thu hoặc Kho bạc Nhà nước và ký số để yêu cầu trích tiền nộp ngân sách nhà nước. Trường hợp tiền thuế phải nộp vào tài khoản thu khác nhau thì lập riêng giấy nộp tiền vào ngân sách nhà nước tương ứng với từng tài khoản thu;",
+                    "diem": [
+                      {
+                        "kyHieu": "b",
+                        "text": "Đối với khoản nộp chưa có trên Cổng thanh toán điện tử hải quan mà người nộp thuế lựa chọn lập chứng từ nộp ngân sách nhà nước, người nộp thuế lập đầy đủ thông tin trên chứng từ nộp ngân sách nhà nước, lựa chọn tổ chức phối hợp thu hoặc Kho bạc Nhà nước và ký số để yêu cầu trích tiền nộp ngân sách nhà nước;"
+                      },
+                      {
+                        "kyHieu": "c",
+                        "text": "Trường hợp người nộp thuế nộp phí hải quan, lệ phí hàng hóa, phương tiện vận tải quá cảnh cho nhiều tờ khai, người nộp thuế cập nhật thông tin số tờ khai đại diện 9999999999 (10 số 9), tổng số tiền phí, lệ phí phải nộp trên giấy nộp tiền vào ngân sách nhà nước. Người nộp thuế ký số để yêu cầu tổ chức phối hợp thu hoặc Kho bạc Nhà nước trích tiền nộp ngân sách nhà nước."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "2",
+                    "text": "Xử lý chứng từ nộp ngân sách nhà nước lập trên Cổng thanh toán điện tử hải quan a) Cổng thanh toán điện tử hải quan tự động tạo số hoặc mã vạch trên chứng từ nộp ngân sách nhà nước và truyền thông tin nộp ngân sách nhà nước đến tổ chức phối hợp thu hoặc Kho bạc Nhà nước nơi người nộp thuế lựa chọn trích tiền;",
+                    "diem": [
+                      {
+                        "kyHieu": "b",
+                        "text": "Trường hợp đủ điều kiện trích nợ, tổ chức phối hợp thu thực hiện trích nợ tài khoản của người nộp thuế theo thông tin nộp thuế do Cổng thanh toán điện tử hải quan truyền đến và ký điện tử trên chứng từ nộp thuế. Tổ chức phối hợp thu phản hồi về việc nộp thuế điện tử thành công đồng thời kèm chứng từ nộp thuế đã được tổ chức phối hợp thu ký điện tử (nếu có) đến Cổng thanh toán điện tử hải quan và chuyển tiền vào tài khoản của Kho bạc Nhà nước mở tại ngân hàng ủy nhiệm thu hoặc qua kênh thanh toán liên ngân hàng chuyển đến Kho bạc Nhà nước theo quy định. Trường hợp tổ chức phối hợp thu không thể hoàn tất thủ tục chuyển tiền vào tài khoản của Kho bạc Nhà nước theo quy định ngay trong ngày giao dịch, tổ chức phối hợp thu phải hoàn tất giao dịch theo quy định tại điểm a.3 khoản 1 Điều 61 Nghị định số 252/2026/NĐ-CP. Đối với ngày cuối cùng của năm, tổ chức phối hợp thu phải phối hợp với ngân hàng ủy nhiệm thu, Kho bạc Nhà nước để hạch toán và truyền chứng từ ngay trong ngày cuối cùng của năm;"
+                      },
+                      {
+                        "kyHieu": "c",
+                        "text": "Khi nhận thông tin chứng từ nộp ngân sách nhà nước, Kho bạc Nhà nước thực hiện trích chuyển tiền vào tài khoản thu ngân sách nhà nước và truyền ngay dữ liệu thông tin thu đến Cổng thanh toán điện tử hải quan;"
+                      },
+                      {
+                        "kyHieu": "d",
+                        "text": "Trường hợp tài khoản mà người nộp thuế lựa chọn để trích tiền không đủ để trích nợ hoặc chưa phù hợp các thông tin liên quan, tổ chức phối hợp thu hoặc Kho bạc Nhà nước phản hồi thông tin đến người nộp thuế để chỉnh sửa, bổ sung và gửi phản hồi thông tin đến Cổng thanh toán điện tử hải quan về yêu cầu trích tiền không thành công."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "3",
+                    "text": "Kiểm tra thông tin nộp ngân sách nhà nước do tổ chức phối hợp thu hoặc Kho bạc Nhà nước gửi qua Cổng thanh toán điện tử hải quan a) Cổng thanh toán điện tử hải quan tự động đối soát thông tin nộp ngân sách nhà nước do tổ chức phối hợp thu hoặc Kho bạc Nhà nước gửi đến với thông tin người nộp thuế đã lập theo quy định tại khoản 1 Điều này; trường hợp đúng với thông tin đã lập thì hệ thống kế toán thuế tập trung của cơ quan hải quan tự động hạch toán thanh khoản nợ, xác nhận hoàn thành nghĩa vụ thuế, tính tiền chậm nộp (nếu có) theo quy định. Trường hợp người nộp thuế nộp phí hải quan, lệ phí hàng hóa, phương tiện vận tải quá cảnh cho nhiều tờ khai, hệ thống kế toán thuế tập trung tự động trừ lùi số tiền phí, lệ phí phải thu theo nguyên tắc tờ khai có thời gian nợ phí, lệ phí xa nhất được trừ nợ trước;",
+                    "diem": [
+                      {
+                        "kyHieu": "b",
+                        "text": "Trường hợp thông tin nộp ngân sách nhà nước do tổ chức phối hợp thu hoặc Kho bạc Nhà nước gửi qua Cổng thanh toán điện tử hải quan có sai, sót, Cổng thanh toán điện tử hải quan thông báo mã lỗi cho tổ chức phối hợp thu hoặc Kho bạc Nhà nước và từ chối cập nhật thông tin nộp tiền vào hệ thống xử lý dữ liệu điện tử hải quan. Sau khi tổ chức phối hợp thu hoặc Kho bạc Nhà nước đã sửa thông tin phù hợp, hệ thống kế toán thuế tập trung của cơ quan hải quan tự động hạch toán thanh khoản nợ, xác nhận hoàn thành nghĩa vụ thuế, tính tiền chậm nộp (nếu có) theo quy định."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "4",
+                    "text": "Đối với thông tin chuyển tiền do ngân hàng ủy nhiệm thu chuyển đến, Kho bạc Nhà nước thực hiện hạch toán kế toán số tiền phát sinh vào tài khoản thu ngân sách nhà nước theo quy định của pháp luật về ngân sách nhà nước, đồng thời truyền bảng kê chứng từ nộp ngân sách nhà nước cho cơ quan hải quan theo quy định.",
+                    "diem": []
+                  },
+                  {
+                    "so": "5",
+                    "text": "Sau khi nhận được thông tin hạch toán thu nộp tiền thuế do Kho bạc Nhà nước gửi đến qua trung tâm dữ liệu của Bộ Tài chính, hệ thống kế toán thuế tập trung của cơ quan hải quan cập nhật thông tin và hạch toán kế toán thanh toán với ngân sách nhà nước theo quy định.",
+                    "diem": []
+                  },
+                  {
+                    "so": "6",
+                    "text": "Trường hợp hệ thống đường truyền có sự cố, các đơn vị xử lý theo quy định tại Điều 17 Thông tư này.",
+                    "diem": []
+                  }
+                ]
+              },
+              {
+                "so": "8",
+                "tieuDe": "Nộp thuế qua tổ chức phối hợp thu",
+                "text": "",
+                "khoan": [
+                  {
+                    "so": "1",
+                    "text": "Nộp thuế điện tử qua hệ thống ứng dụng của tổ chức phối hợp thu a) Người nộp thuế truy cập vào hệ thống ứng dụng của tổ chức phối hợp thu lựa chọn nộp ngân sách nhà nước và thực hiện lập chứng từ nộp ngân sách nhà nước theo Mẫu số 01 hoặc Mẫu số 02 tại Phụ lục ban hành kèm theo Nghị định số 347/2025/NĐ-CP. Trường hợp người nộp thuế nộp phí hải quan, lệ phí hàng hóa, phương tiện vận tải quá cảnh cho nhiều tờ khai, người nộp thuế thực hiện theo điểm c khoản 1 Điều 7 Thông tư này;",
+                    "diem": [
+                      {
+                        "kyHieu": "b",
+                        "text": "Hệ thống của tổ chức phối hợp thu đối chiếu thông tin chứng từ nộp ngân sách nhà nước của người nộp thuế lập với thông tin truy vấn trên Cổng thanh toán điện tử hải quan: b.1) Trường hợp thông tin được lập phù hợp với thông tin truy vấn trên Cổng thanh toán điện tử hải quan, tổ chức phối hợp thu trích tiền của người nộp thuế theo quy định tại điểm b khoản 2 Điều 7 Thông tư này; b.2) Trường hợp thông tin được lập chưa phù hợp với thông tin truy vấn trên Cổng thanh toán điện tử hải quan (trừ thông tin về số tiền), hệ thống của tổ chức phối hợp thu phản hồi thông tin để người nộp thuế sửa đổi, bổ sung. Trường hợp thông tin được lập chưa phù hợp nhưng người nộp thuế thực hiện trích chuyển tiền thì thực hiện trích, chuyển tiền theo quy định tại điểm b khoản 2 Điều 7 Thông tư này; b.3) Trường hợp thông tin người nộp thuế được lập không có trên Cổng thanh toán điện tử hải quan, hệ thống của tổ chức phối hợp thu phản hồi thông tin cho người nộp thuế. Người nộp thuế thực hiện kiểm tra, sửa đổi, bổ sung thông tin hoặc phản hồi trên Cổng thông tin điện tử hải quan để được hỗ trợ. Tổ chức phối hợp thu trích chuyển tiền theo quy định tại điểm b khoản 2 Điều 7 Thông tư này;"
+                      },
+                      {
+                        "kyHieu": "c",
+                        "text": "Trường hợp hệ thống không truyền nhận được thông tin nộp ngân sách nhà nước giữa Cổng thanh toán điện tử hải quan và tổ chức phối hợp thu, người nộp thuế cung cấp chứng từ nộp ngân sách nhà nước được lập trên Cổng thanh toán điện tử hải quan, tổ chức phối hợp thu sử dụng máy quét thông tin mã vạch để lấy toàn bộ thông tin chứng từ nộp ngân sách nhà nước và thực hiện các bước tiếp theo như quy định tại điểm b khoản 2 Điều 7 Thông tư này."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "2",
+                    "text": "Người nộp thuế khai các thông tin liên quan đến số tiền phải nộp cho từng loại tiền ghi trên chứng từ nộp ngân sách nhà nước (giấy nộp tiền, bảng kê nộp thuế) tại điểm giao dịch của tổ chức phối hợp thu để thực hiện nộp tiền thuế hoặc yêu cầu trích chuyển tiền nộp thuế a) Trường hợp thông tin chưa phù hợp với thông tin truy vấn trên Cổng thanh toán điện tử hải quan (trừ thông tin về số tiền), tổ chức phối hợp thu yêu cầu người nộp thuế làm rõ, sửa đổi, bổ sung thông tin phù hợp trước khi chuyển tiền;",
+                    "diem": [
+                      {
+                        "kyHieu": "b",
+                        "text": "Trường hợp thông tin người nộp thuế khai nhưng không có trên Cổng thanh toán điện tử hải quan, tổ chức phối hợp thu thông báo cho người nộp thuế để kiểm tra lại thông tin trên chứng từ nộp ngân sách nhà nước và phản hồi lại bộ phận hỗ trợ (điện thoại và địa chỉ trên Cổng thông tin điện tử hải quan) để được xử lý; trường hợp cơ quan hải quan chưa xử lý, tổ chức phối hợp thu căn cứ thông tin khai của người nộp thuế để thực hiện trích tiền hoặc thu tiền của người nộp thuế chuyển ngay vào tài khoản thu của Kho bạc Nhà nước mở tại ngân hàng ủy nhiệm thu hoặc tài khoản thu của Kho bạc Nhà nước qua kênh thanh toán liên ngân hàng; đồng thời truyền ngay dữ liệu thông tin thu đến Cổng thanh toán điện tử hải quan."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "3",
+                    "text": "Hệ thống xử lý dữ liệu điện tử hải quan kiểm tra thông tin do tổ chức phối hợp thu gửi đến, hệ thống kế toán thuế tập trung của cơ quan hải quan cập nhật thông tin thu, hạch toán thanh khoản nợ, xác nhận hoàn thành nghĩa vụ thuế, thông quan hàng hóa, tính tiền chậm nộp (nếu có) theo quy định. Trường hợp người nộp thuế nộp phí hải quan, lệ phí hàng hóa, phương tiện vận tải quá cảnh cho nhiều tờ khai, hệ thống kế toán thuế tập trung của cơ quan hải quan tự động trừ lùi số tiền phí, lệ phí phải thu theo nguyên tắc thời gian nợ phí, lệ phí xa nhất được trừ nợ trước.",
+                    "diem": []
+                  },
+                  {
+                    "so": "4",
+                    "text": "Sau khi nhận được thông tin chuyển tiền do ngân hàng ủy nhiệm thu hoặc qua kênh thanh toán liên ngân hàng chuyển đến Kho bạc Nhà nước thực hiện hạch toán kế toán số tiền phát sinh vào tài khoản thu ngân sách nhà nước hoặc tài khoản phí chờ nộp ngân sách nhà nước của cơ quan hải quan mở tại Kho bạc Nhà nước. Kho bạc Nhà nước truyền bảng kê chứng từ nộp ngân sách nhà nước cho cơ quan hải quan qua trung tâm dữ liệu của Bộ Tài chính.",
+                    "diem": []
+                  },
+                  {
+                    "so": "5",
+                    "text": "Sau khi nhận được thông tin hạch toán thu, nộp ngân sách nhà nước do Kho bạc Nhà nước gửi đến, hệ thống kế toán thuế tập trung của cơ quan hải quan cập nhật thông tin và hạch toán kế toán thanh toán với ngân sách nhà nước theo quy định.",
+                    "diem": []
+                  },
+                  {
+                    "so": "6",
+                    "text": "Trường hợp hệ thống đường truyền có sự cố, các đơn vị xử lý theo quy định tại Điều 17 Thông tư này.",
+                    "diem": []
+                  }
+                ]
+              },
+              {
+                "so": "9",
+                "tieuDe": "Nộp thuế qua ngân hàng phối hợp thu đồng thời có ủy nhiệm thu với Kho bạc Nhà nước",
+                "text": "",
+                "khoan": [
+                  {
+                    "so": "1",
+                    "text": "Người nộp thuế truy cập vào hệ thống ứng dụng của ngân hàng phối hợp thu đồng thời có ủy nhiệm thu với Kho bạc Nhà nước (sau đây gọi là ngân hàng) và thực hiện lập chứng từ nộp ngân sách nhà nước Mẫu số 01 hoặc Mẫu số 02 tại Phụ lục ban hành kèm theo Nghị định số 347/2025/NĐ-CP:",
+                    "diem": [
+                      {
+                        "kyHieu": "a",
+                        "text": "Trường hợp thông tin được lập phù hợp với thông tin truy vấn trên Cổng thanh toán điện tử hải quan, ngân hàng thực hiện trích tiền của người nộp thuế và truyền ngay thông tin thu đến Cổng thanh toán điện tử hải quan;"
+                      },
+                      {
+                        "kyHieu": "b",
+                        "text": "Trường hợp thông tin được lập chưa phù hợp với thông tin truy vấn trên Cổng thanh toán điện tử hải quan (trừ thông tin về số tiền), hệ thống của ngân hàng phản hồi thông tin cho người nộp thuế sửa đổi, bổ sung thông tin trước khi trích tiền của người nộp thuế và truyền ngay thông tin thu đến Cổng thanh toán điện tử hải quan. Trường hợp thông tin được lập chưa phù hợp về số tiền trên Cổng thanh toán điện tử hải quan, hệ thống của ngân hàng phản hồi thông tin cho người nộp thuế; trường hợp người nộp thuế vẫn yêu cầu trích tiền thì ngân hàng trích tiền và truyền ngay thông tin đến Cổng thanh toán điện tử hải quan;"
+                      },
+                      {
+                        "kyHieu": "c",
+                        "text": "Trường hợp thông tin người nộp thuế lập không có trên Cổng thanh toán điện tử hải quan, hệ thống của ngân hàng phản hồi thông tin cho người nộp thuế. Người nộp thuế thực hiện kiểm tra, sửa đổi, bổ sung thông tin hoặc phản hồi trên Cổng thanh toán điện tử hải quan trước khi trích chuyển tiền và truyền ngay thông tin thu đến Cổng thanh toán điện tử hải quan;"
+                      },
+                      {
+                        "kyHieu": "d",
+                        "text": "Trường hợp hệ thống không truyền nhận được thông tin nộp ngân sách nhà nước giữa Cổng thanh toán điện tử hải quan và ngân hàng, người nộp thuế cung cấp chứng từ nộp ngân sách nhà nước được lập trên Cổng thanh toán điện tử hải quan, ngân hàng sử dụng máy quét thông tin mã vạch để lấy toàn bộ thông tin chứng từ nộp ngân sách nhà nước và thực hiện các bước tiếp theo như quy định tại điểm a, điểm b khoản này;"
+                      },
+                      {
+                        "kyHieu": "đ",
+                        "text": "Sau khi nhận chứng từ nộp tiền liên ngân hàng, ngân hàng kiểm tra thông tin trên lệnh chuyển tiền, đối chiếu với thông tin truy vấn trên Cổng thanh toán điện tử hải quan, trình tự xử lý theo quy định tại điểm a, điểm b, điểm c khoản này. Trường hợp có sai, sót thì xử lý theo quy định tại Điều 18, Điều 19 Thông tư này;"
+                      },
+                      {
+                        "kyHieu": "e",
+                        "text": "Trường hợp người nộp thuế nộp phí hải quan, lệ phí hàng hóa, phương tiện vận tải quá cảnh cho nhiều tờ khai, người nộp thuế thực hiện theo điểm c khoản 1 Điều 7 Thông tư này."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "2",
+                    "text": "Hệ thống kế toán thuế tập trung tự động kiểm tra thông tin do ngân hàng gửi qua Cổng thanh toán điện tử hải quan và thực hiện theo quy định tại khoản 3 Điều 7 Thông tư này.",
+                    "diem": []
+                  },
+                  {
+                    "so": "3",
+                    "text": "Sau khi nhận được thông tin do ngân hàng chuyển đến, Kho bạc Nhà nước thực hiện hạch toán kế toán số tiền phát sinh vào tài khoản thu ngân sách nhà nước hoặc tài khoản phí chờ nộp ngân sách nhà nước của cơ quan hải quan mở tại Kho bạc Nhà nước theo quy định, đồng thời truyền bảng kê chứng từ nộp ngân sách nhà nước cho cơ quan hải quan theo quy định.",
+                    "diem": []
+                  },
+                  {
+                    "so": "4",
+                    "text": "Sau khi nhận được thông tin hạch toán thu nộp tiền thuế do Kho bạc Nhà nước gửi đến, cơ quan hải quan cập nhật thông tin và hạch toán kế toán thanh toán với ngân sách nhà nước theo quy định.",
+                    "diem": []
+                  },
+                  {
+                    "so": "5",
+                    "text": "Trường hợp hệ thống đường truyền dữ liệu giữa ngân hàng và Cổng thanh toán điện tử hải quan có sự cố, các đơn vị thực hiện theo quy định tại Điều 17 Thông tư này.",
+                    "diem": []
+                  },
+                  {
+                    "so": "6",
+                    "text": "Người nộp thuế kê khai các thông tin liên quan đến số tiền phải nộp cho từng loại tiền ghi trên chứng từ nộp ngân sách nhà nước (giấy nộp tiền, bảng kê nộp thuế) tại điểm giao dịch của ngân hàng phối hợp thu đồng thời có ủy nhiệm thu với Kho bạc Nhà nước, ngân hàng thực hiện theo quy định tại khoản 2 Điều 8 Thông tư này.",
+                    "diem": []
+                  }
+                ]
+              },
+              {
+                "so": "10",
+                "tieuDe": "Nộp thuế qua tổ chức chưa phối hợp thu",
+                "text": "",
+                "khoan": [
+                  {
+                    "so": "1",
+                    "text": "Người nộp thuế lập chứng từ nộp ngân sách nhà nước Mẫu số 01 hoặc Mẫu số 02 tại Phụ lục ban hành kèm theo Nghị định số 347/2025/NĐ-CP trên hệ thống ứng dụng của tổ chức chưa phối hợp thu. Trường hợp người nộp thuế nộp phí hải quan, lệ phí hàng hóa, phương tiện vận tải quá cảnh cho nhiều tờ khai, người nộp thuế thực hiện theo điểm c khoản 1 Điều 7 Thông tư này.",
+                    "diem": []
+                  },
+                  {
+                    "so": "2",
+                    "text": "Tổ chức chưa phối hợp thu chuyển tiền và truyền đầy đủ thông tin trên chứng từ giao dịch nộp ngân sách nhà nước đến ngân hàng ủy nhiệm thu hoặc tài khoản thu của Kho bạc Nhà nước qua kênh thanh toán liên ngân hàng.",
+                    "diem": []
+                  },
+                  {
+                    "so": "3",
+                    "text": "Người nộp thuế kê khai các thông tin liên quan đến số tiền phải nộp cho từng loại tiền hoặc mã định danh khoản phải nộp (ID) ghi trên chứng từ nộp ngân sách nhà nước (giấy nộp tiền, bảng kê nộp thuế) tại điểm giao dịch của tổ chức chưa phối hợp thu. Tổ chức chưa phối hợp thu chuyển tiền và truyền đầy đủ thông tin trên chứng từ giao dịch nộp ngân sách nhà nước đến ngân hàng ủy nhiệm thu hoặc tài khoản thu của Kho bạc Nhà nước qua kênh thanh toán liên ngân hàng.",
+                    "diem": []
+                  },
+                  {
+                    "so": "4",
+                    "text": "Ngân hàng ủy nhiệm thu truyền đầy đủ thông tin chứng từ nộp ngân sách nhà nước đến Cổng thanh toán điện tử hải quan. Việc kiểm tra, hạch toán thông tin thu thực hiện theo quy định tại khoản 2, khoản 3, khoản 4, khoản 5 Điều 9 Thông tư này.",
+                    "diem": []
+                  }
+                ]
+              },
+              {
+                "so": "11",
+                "tieuDe": "Nộp thuế trực tiếp tại Kho bạc Nhà nước",
+                "text": "",
+                "khoan": [
+                  {
+                    "so": "1",
+                    "text": "Người nộp thuế xác định số tiền thuế phải nộp cho từng loại thuế, kê khai đầy đủ các thông tin về thu ngân sách hoặc mã định danh khoản phải nộp (ID) trên chứng từ nộp ngân sách nhà nước gửi Kho bạc Nhà nước để nộp tiền hoặc trích chuyển tiền nộp thuế.",
+                    "diem": []
+                  },
+                  {
+                    "so": "2",
+                    "text": "Kho bạc Nhà nước kiểm tra thông tin người nộp thuế kê khai, đối chiếu với thông tin truy vấn trên Cổng thanh toán điện tử hải quan và xử lý như sau:",
+                    "diem": [
+                      {
+                        "kyHieu": "a",
+                        "text": "Trường hợp thông tin phù hợp với thông tin truy vấn trên Cổng thanh toán điện tử hải quan, Kho bạc Nhà nước thực hiện: a.1) Trích tiền hoặc thu tiền của người nộp thuế để chuyển vào tài khoản thu nộp tiền thuế tại Kho bạc Nhà nước; a.2) Hạch toán kế toán số tiền phát sinh vào tài khoản thu ngân sách nhà nước hoặc tài khoản phí chờ nộp ngân sách nhà nước của cơ quan hải quan mở tại Kho bạc Nhà nước; a.3) Truyền thông tin thu đến Cổng thanh toán điện tử hải quan định kỳ không quá 15 phút một lần. Cuối ngày hoặc chậm nhất 10 giờ của ngày làm việc tiếp theo, Kho bạc Nhà nước truyền bảng kê chứng từ nộp ngân sách nhà nước qua trung tâm dữ liệu của Bộ Tài chính để cơ quan hải quan đối chiếu với chứng từ đã truyền trong ngày;"
+                      },
+                      {
+                        "kyHieu": "b",
+                        "text": "Trường hợp thông tin chưa phù hợp với thông tin truy vấn trên Cổng thanh toán điện tử hải quan, Kho bạc Nhà nước thực hiện như sau: b.1) Trường hợp chưa phù hợp một trong các nội dung về mã số thuế, tên người nộp thuế, số tiền thuế, số tờ khai, Kho bạc Nhà nước yêu cầu người nộp thuế sửa đổi, bổ sung thông tin bảng kê nộp thuế phù hợp với thông tin truy vấn trên Cổng thanh toán điện tử hải quan trước khi chuyển tiền; b.2) Trường hợp chưa phù hợp về thông tin mục lục ngân sách (mã chương, mã tiểu mục) nhưng người nộp thuế không thực hiện sửa đổi, bổ sung thông tin, Kho bạc Nhà nước hạch toán vào tài khoản chờ xử lý các khoản thu của cơ quan hải quan. Sau đó, Kho bạc Nhà nước phối hợp với cơ quan hải quan kiểm tra và bổ sung thông tin theo quy định;"
+                      },
+                      {
+                        "kyHieu": "c",
+                        "text": "Trường hợp kiểm tra thông tin người nộp thuế kê khai nhưng không có thông tin trên Cổng thanh toán điện tử hải quan, Kho bạc Nhà nước phản hồi lại bộ phận hỗ trợ của cơ quan hải quan để được xử lý; trường hợp cơ quan hải quan chưa xử lý, Kho bạc Nhà nước căn cứ thông tin người nộp thuế kê khai trên chứng từ nộp ngân sách nhà nước và truy vấn các thông tin còn lại khác trên chứng từ nộp tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt (trừ mã chương, mã tiểu mục) trong cơ sở dữ liệu trên Cổng thanh toán điện tử hải quan để thực hiện: c.1) Trích tiền từ tài khoản của người nộp thuế hoặc thu tiền của người nộp thuế và hạch toán vào tài khoản chờ xử lý các khoản thu của cơ quan hải quan, đồng thời thông báo cho cơ quan hải quan để bổ sung thông tin liên quan; c.2) Sau khi bổ sung thông tin phù hợp thì Kho bạc Nhà nước tiếp tục thực hiện các bước theo quy định tại điểm a khoản 2 Điều này;"
+                      },
+                      {
+                        "kyHieu": "d",
+                        "text": "Trường hợp người nộp thuế cung cấp chứng từ nộp ngân sách nhà nước được lập trên Cổng thanh toán điện tử hải quan, Kho bạc Nhà nước nhập vào chương trình thu nộp thuế mã định danh khoản phải nộp hoặc sử dụng máy quét thông tin mã vạch để lấy toàn bộ thông tin chứng từ nộp ngân sách nhà nước và thực hiện các bước tiếp theo quy định tại điểm a khoản này;"
+                      },
+                      {
+                        "kyHieu": "đ",
+                        "text": "Trường hợp người nộp thuế nộp phí hải quan, lệ phí hàng hóa, phương tiện vận tải quá cảnh cho nhiều tờ khai, người nộp thuế thực hiện theo điểm c khoản 1 Điều 7 Thông tư này."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "3",
+                    "text": "Sau khi nhận được thông tin hạch toán thu nộp tiền thuế do Kho bạc Nhà nước chuyển đến, hệ thống kế toán thuế tập trung của cơ quan hải quan cập nhật, hạch toán kế toán thanh khoản nợ và số thu thuế, xác nhận hoàn thành nghĩa vụ về thuế và thông quan hàng hóa, tính tiền chậm nộp (nếu có) cho người nộp thuế theo quy định. Trường hợp hệ thống không tự động thông quan do thông tin nộp tiền không phù hợp với thông tin phải nộp trong hệ thống kế toán thuế tập trung, cơ quan hải quan xử lý theo khoản 3 Điều 17 Thông tư này.",
+                    "diem": []
+                  },
+                  {
+                    "so": "4",
+                    "text": "Trường hợp hệ thống đường truyền dữ liệu giữa Kho bạc Nhà nước và Cổng thanh toán điện tử hải quan có sự cố, các đơn vị thực hiện theo quy định tại Điều 17 Thông tư này.",
+                    "diem": []
+                  }
+                ]
+              },
+              {
+                "so": "12",
+                "tieuDe": "Nộp thuế tại cơ quan hải quan và thời hạn chuyển tiền vào ngân sách nhà nước",
+                "text": "",
+                "khoan": [
+                  {
+                    "so": "1",
+                    "text": "Người nộp thuế xác định số tiền thuế phải nộp cho từng loại thuế, đến cơ quan hải quan nơi mở tờ khai để nộp tiền.",
+                    "diem": []
+                  },
+                  {
+                    "so": "2",
+                    "text": "Cơ quan hải quan nơi mở tờ khai sử dụng chứng từ thu tiền để thu tiền của người nộp thuế, hạch toán kế toán thanh khoản nợ thuế và số thu thuế, xác nhận hoàn thành nghĩa vụ về thuế và thông quan hàng hóa theo quy định.",
+                    "diem": []
+                  },
+                  {
+                    "so": "3",
+                    "text": "Cơ quan hải quan nộp tiền vào tài khoản thu ngân sách nhà nước theo quy định tại khoản 5 Điều 25 Nghị định số 252/2026/NĐ-CP.",
+                    "diem": []
+                  }
+                ]
+              },
+              {
+                "so": "13",
+                "tieuDe": "Cấp chứng từ nộp ngân sách nhà nước",
+                "text": "",
+                "khoan": [
+                  {
+                    "so": "1",
+                    "text": "Kho bạc Nhà nước, tổ chức phối hợp thu, tổ chức chưa phối hợp thu thực hiện cấp chứng từ nộp ngân sách nhà nước cho người nộp thuế theo quy định tại Điều 4 Nghị định số 347/2025/NĐ-CP.",
+                    "diem": []
+                  },
+                  {
+                    "so": "2",
+                    "text": "Trường hợp người nộp thuế đề nghị cấp chứng từ nộp ngân sách nhà nước phục hồi, Kho bạc Nhà nước hoặc tổ chức phối hợp thu, tổ chức chưa phối hợp thu nơi người nộp thuế trích tài khoản, thực hiện cấp bản sao chứng từ nộp ngân sách nhà nước.",
+                    "diem": []
+                  }
+                ]
+              },
+              {
+                "so": "14",
+                "tieuDe": "Bảo lãnh thuế",
+                "text": "",
+                "khoan": [
+                  {
+                    "so": "1",
+                    "text": "Bảo lãnh khoản nộp ngân sách nhà nước đối với hàng hóa xuất khẩu, nhập khẩu được thực hiện theo quy định của Luật số 108/2025/QH15, Luật Thuế xuất khẩu, thuế nhập khẩu số 107/2016/QH13, pháp luật về hải quan. Khi phát hành bảo lãnh thuế tổ chức tín dụng, chi nhánh ngân hàng nước ngoài phối hợp thu thực hiện:",
+                    "diem": [
+                      {
+                        "kyHieu": "a",
+                        "text": "Chuyển thông tin thư bảo lãnh thuế qua Cổng thanh toán điện tử hải quan. Trường hợp thông tin thư bảo lãnh thuế điện tử truyền không phù hợp (về mã số thuế, số tờ khai hoặc số hóa đơn hoặc số vận đơn, số hiệu và ký hiệu bảo lãnh thuế, mã ngân hàng phối hợp thu cấp thư bảo lãnh thuế), hệ thống xử lý dữ liệu điện tử hải quan từ chối cập nhật thông tin bảo lãnh thuế;"
+                      },
+                      {
+                        "kyHieu": "b",
+                        "text": "Cấp cho người nộp thuế thư bảo lãnh thuế bảo đảm đầy đủ thông tin để người nộp thuế khai tờ khai hải quan."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "2",
+                    "text": "Hệ thống xử lý dữ liệu điện tử hải quan kiểm tra thông tin bảo lãnh điện tử do tổ chức tín dụng, chi nhánh ngân hàng nước ngoài phối hợp thu chuyển qua Cổng thanh toán điện tử hải quan với thông tin thư bảo lãnh do người nộp thuế khai báo trên tờ khai hải quan như sau:",
+                    "diem": [
+                      {
+                        "kyHieu": "a",
+                        "text": "Trường hợp thông tin phù hợp (về mã số thuế, số tờ khai hoặc số hóa đơn hoặc số vận đơn, số hiệu và ký hiệu bảo lãnh thuế, mã ngân hàng phối hợp thu cấp thư bảo lãnh thuế), hệ thống kế toán thuế tập trung của cơ quan hải quan tự động xác nhận thực hiện nghĩa vụ thuế bằng sử dụng bảo lãnh;"
+                      },
+                      {
+                        "kyHieu": "b",
+                        "text": "Trường hợp thông tin không phù hợp, hệ thống không xác nhận thực hiện nghĩa vụ thuế bằng sử dụng bảo lãnh và phản hồi lý do cho người nộp thuế."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "3",
+                    "text": "Tổ chức tín dụng, chi nhánh ngân hàng nước ngoài phối hợp thu theo dõi tình hình sử dụng bảo lãnh thuế điện tử trên Cổng thanh toán điện tử hải quan.",
+                    "diem": []
+                  },
+                  {
+                    "so": "4",
+                    "text": "Trường hợp tổ chức tín dụng, chi nhánh ngân hàng nước ngoài phát hành bảo lãnh đề nghị dừng sử dụng bảo lãnh chung (hủy ngang), cơ quan hải quan thực hiện chấm dứt sử dụng bảo lãnh chung đó trên hệ thống đối với nghĩa vụ phát sinh của các tờ khai hải quan sau khi nhận được đề nghị dừng bảo lãnh chung đồng thời thông báo cho tổ chức tín dụng, chi nhánh ngân hàng nước ngoài về việc tiếp nhận đề nghị và thời gian cơ quan hải quan dừng sử dụng bảo lãnh. Cơ quan hải quan thông báo với tổ chức tín dụng, chi nhánh ngân hàng nước ngoài chính thức chấp thuận chấm dứt bảo lãnh chung sau khi tiền thuế, tiền chậm nộp, tiền phạt (nếu có) của các tờ khai đã sử dụng bảo lãnh chung đó được nộp đủ vào ngân sách nhà nước.",
+                    "diem": []
+                  },
+                  {
+                    "so": "5",
+                    "text": "Việc bảo lãnh khoản nộp ngân sách nhà nước đối với hàng hóa xuất khẩu, nhập khẩu tại tổ chức tín dụng, chi nhánh ngân hàng nước ngoài chưa phối hợp thu. Người nộp thuế nộp thư bảo lãnh của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài chưa phối hợp thu cho cơ quan hải quan, cơ quan hải quan kiểm tra, cập nhật thông tin bảo lãnh vào hệ thống trước khi xác nhận thực hiện nghĩa vụ thuế bằng bảo lãnh. Mục 2. TRAO ĐỔI, XỬ LÝ THÔNG TIN GIAO DỊCH THUẾ ĐỐI VỚI HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU",
+                    "diem": []
+                  }
+                ]
+              },
+              {
+                "so": "15",
+                "tieuDe": "Thông tin trao đổi, cung cấp giữa cơ quan hải quan, tổ chức tín dụng, chi nhánh ngân hàng nước ngoài, tổ chức cung ứng dịch vụ thanh toán, tổ chức cung ứng dịch vụ trung gian thanh toán, tổ chức dịch vụ khác",
+                "text": "",
+                "khoan": [
+                  {
+                    "so": "1",
+                    "text": "Cơ quan hải quan cung cấp thông tin phục vụ thu, nộp, bảo lãnh khoản nộp ngân sách nhà nước qua Cổng thanh toán điện tử hải quan như sau:",
+                    "diem": [
+                      {
+                        "kyHieu": "a",
+                        "text": "Cơ quan hải quan có trách nhiệm cập nhật, bổ sung đầy đủ, chính xác, kịp thời thông tin chung, Danh mục Kho bạc Nhà nước, Danh mục cơ quan hải quan, Danh mục ngân hàng ủy nhiệm thu, Danh mục tổ chức phối hợp thu, Danh mục tài khoản thu ngân sách nhà nước, Danh mục mã tiểu mục của mục lục ngân sách nhà nước;"
+                      },
+                      {
+                        "kyHieu": "b",
+                        "text": "Cung cấp đầy đủ, kịp thời, chính xác thông tin dữ liệu về khoản nộp ngân sách nhà nước trên Cổng thanh toán điện tử hải quan bao gồm các thông tin sau: mã số thuế của người nộp thuế, tên người nộp thuế, nội dung khoản phải nộp, số tiền phải nộp, loại tiền, số tờ khai, số quyết định, số thông báo của cơ quan có thẩm quyền đối với khoản phải nộp (nếu có), tên tài khoản nộp ngân sách nhà nước, mã và tên chương, mã và tên tiểu mục, mã và tên cơ quan thu, mã và tên Kho bạc Nhà nước hạch toán thu;"
+                      },
+                      {
+                        "kyHieu": "c",
+                        "text": "Cung cấp, đăng tải và cập nhật kịp thời các thông tin liên quan đến danh mục tổ chức phối hợp thu, chuẩn kết nối, mã định danh khoản phải nộp và số tham chiếu trên Cổng thông tin điện tử hải quan;"
+                      },
+                      {
+                        "kyHieu": "d",
+                        "text": "Cung cấp một số thông tin tờ khai hải quan điện tử để thực hiện thủ tục thanh toán qua ngân hàng cho các tổ chức phối hợp thu theo quy định của pháp luật về hải quan;"
+                      },
+                      {
+                        "kyHieu": "đ",
+                        "text": "Hạch toán trừ nợ, xác nhận hoàn thành nghĩa vụ thuế và tính tiền chậm nộp (nếu phát sinh) ngay sau khi nhận thông tin nộp tiền điện tử do tổ chức phối hợp thu, Kho bạc Nhà nước truyền qua Cổng thanh toán điện tử hải quan."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "2",
+                    "text": "Hình thức trao đổi, cung cấp thông tin a) Việc trao đổi, cung cấp thông tin giữa cơ quan hải quan với Kho bạc Nhà nước, cơ quan nhà nước có thẩm quyền khác, tổ chức phối hợp thu được thực hiện theo hình thức truyền nhận dữ liệu điện tử giữa Cổng thanh toán điện tử hải quan và Cổng trao đổi thông tin điện tử hoặc hệ thống trao đổi, cung cấp thông tin của Kho bạc Nhà nước, các cơ quan nhà nước có thẩm quyền, tổ chức phối hợp thu;",
+                    "diem": [
+                      {
+                        "kyHieu": "b",
+                        "text": "Xây dựng Cổng trao đổi thông tin điện tử hoặc hệ thống trao đổi, cung cấp thông tin điện tử bảo đảm an ninh, an toàn, bảo mật và liên tục theo quy định tại khoản 2 Điều 36 Luật số 108/2025/QH15."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "3",
+                    "text": "Tổ chức phối hợp thu sau khi trích tiền của người nộp thuế, truyền ngay dữ liệu thông tin thu theo đúng định dạng thống nhất (một thông điệp truyền sang Cổng thanh toán điện tử hải quan theo từng tờ khai hoặc nhiều tờ khai, từng hồ sơ hoặc nhiều hồ sơ tương ứng với một giấy nộp tiền) đến Cổng thanh toán điện tử hải quan.",
+                    "diem": []
+                  }
+                ]
+              },
+              {
+                "so": "16",
+                "tieuDe": "Kết nối kỹ thuật giữa Cổng thanh toán điện tử hải quan và hệ thống trao đổi thông tin của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài, tổ chức cung ứng dịch vụ thanh toán, tổ chức cung ứng dịch vụ trung gian thanh toán, tổ chức dịch vụ khác",
+                "text": "",
+                "khoan": [
+                  {
+                    "so": "1",
+                    "text": "Cục Hải quan thực hiện công khai tiêu chuẩn kỹ thuật trên Trang thông tin điện tử (www.customs.gov.vn), khung thoả thuận phối hợp thu ngân sách nhà nước; Cổng thanh toán điện tử hải quan và có trách nhiệm cập nhật nếu có thay đổi.",
+                    "diem": []
+                  },
+                  {
+                    "so": "2",
+                    "text": "Tổ chức đề nghị phối hợp thu đáp ứng các tiêu chuẩn kỹ thuật theo quy định tại khoản 1 Điều này gửi đề nghị kết nối đến Cục Hải quan.",
+                    "diem": []
+                  },
+                  {
+                    "so": "3",
+                    "text": "Đề nghị kết nối với Cổng thanh toán điện tử hải quan bao gồm:",
+                    "diem": [
+                      {
+                        "kyHieu": "a",
+                        "text": "Văn bản đề nghị kết nối với Cổng thanh toán điện tử hải quan (theo Mẫu số 01/KNNT-TTĐT tại Phụ lục ban hành kèm theo Thông tư này);"
+                      },
+                      {
+                        "kyHieu": "b",
+                        "text": "Tài liệu chứng minh về việc đáp ứng các tiêu chuẩn kỹ thuật theo quy định tại khoản 1 Điều này."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "4",
+                    "text": "Tiếp nhận, xử lý văn bản đề nghị kết nối với Cổng thanh toán điện tử hải quan:",
+                    "diem": [
+                      {
+                        "kyHieu": "a",
+                        "text": "Trong thời hạn 10 ngày làm việc kể từ ngày nhận được đề nghị kết nối của tổ chức phối hợp thu, Cục Hải quan thực hiện kiểm tra các tài liệu và có thông báo gửi cho tổ chức đề nghị kết nối về việc đảm bảo, hoặc chưa đảm bảo các điều kiện về kết nối với Cổng thanh toán điện tử hải quan, hoặc yêu cầu bổ sung thông tin theo Mẫu số 02/TBKN-TTĐT ban hành kèm theo Thông tư này;"
+                      },
+                      {
+                        "kyHieu": "b",
+                        "text": "Trường hợp đáp ứng các điều kiện về kết nối, sau khi nhận được thông báo về việc đảm bảo kết nối, tổ chức thực hiện các thủ tục kết nối kỹ thuật với Cổng thanh toán điện tử hải quan;"
+                      },
+                      {
+                        "kyHieu": "c",
+                        "text": "Sau khi đã kết nối kỹ thuật thành công và đảm bảo việc truyền nhận thông tin thu, nộp, bảo lãnh tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt; trong thời hạn 05 ngày làm việc kể từ ngày kết nối và truyền nhận thông tin giữa các hệ thống, Cục Hải quan và tổ chức đề nghị phối hợp thu thống nhất nội dung, thời gian ký thỏa thuận; Trường hợp không đạt các tiêu chuẩn kết nối thì Cục Hải quan có văn bản thông báo từ chối ký thỏa thuận và nêu rõ lý do."
+                      },
+                      {
+                        "kyHieu": "d",
+                        "text": "Chậm nhất 10 ngày làm việc sau khi ký thỏa thuận, Cục Hải quan có thông báo công khai bổ sung danh sách tổ chức phối hợp thu trên Cổng thông tin điện tử hải quan và Cổng thanh toán điện tử hải quan."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "5",
+                    "text": "Thay đổi, bổ sung thông tin đã ký thỏa thuận a) Trong quá trình trao đổi, cung cấp thông tin, tổ chức phối hợp thu có thay đổi, bổ sung thông tin đã ký thỏa thuận thì trong thời hạn 10 ngày làm việc kể từ ngày phát sinh thay đổi, tổ chức đã tham gia kết nối phải gửi văn bản theo Mẫu số 01/KNNT-TTĐT ban hành kèm theo Thông tư này kèm theo các tài liệu liên quan đến nội dung thay đổi đến Cục Hải quan;",
+                    "diem": [
+                      {
+                        "kyHieu": "b",
+                        "text": "Trường hợp các thay đổi liên quan đến văn bản thỏa thuận đã ký thì hai bên phải ký phụ lục văn bản thỏa thuận bổ sung;"
+                      },
+                      {
+                        "kyHieu": "c",
+                        "text": "Trường hợp các thay đổi liên quan đến tiêu chuẩn kỹ thuật ảnh hưởng đến việc kết nối thì Cục Hải quan kiểm tra các tiêu chuẩn kết nối trước khi ký phụ lục văn bản thỏa thuận bổ sung;"
+                      },
+                      {
+                        "kyHieu": "d",
+                        "text": "Trong thời hạn 05 ngày làm việc kể từ ngày nhận được đầy đủ văn bản, tài liệu theo quy định tại điểm a khoản này hoặc sau khi kiểm tra kết nối theo quy định tại điểm c khoản này, Cục Hải quan và tổ chức đề nghị phối hợp thu thống nhất nội dung, thời gian ký thỏa thuận bổ sung."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "6",
+                    "text": "Tạm ngừng, chấm dứt kết nối với Cổng thanh toán điện tử hải quan a) Trường hợp tổ chức phối hợp thu tạm ngừng hoặc ngừng cung cấp dịch vụ liên quan đến thu, nộp thuế thì: Tổ chức phối hợp thu phải gửi thông báo cho người nộp thuế có liên quan và Cục Hải quan bằng văn bản chậm nhất 30 ngày trước ngày tạm ngừng hoặc ngừng cung cấp dịch vụ (trường hợp tạm ngừng phải ghi rõ thời điểm tạm ngừng và thời điểm dự kiến bắt đầu trở lại hoạt động). Trường hợp ngừng cung cấp dịch vụ thì hai bên ký biên bản chấm dứt thỏa thuận trong thời hạn 10 ngày làm việc kể từ ngày Cục Hải quan nhận được thông báo ngừng cung cấp dịch vụ của tổ chức phối hợp thu. Ngay sau khi nhận được thông báo tạm ngừng hoặc ngừng cung cấp dịch vụ của tổ chức phối hợp thu, Cục Hải quan thực hiện tạm ngừng hoặc ngừng kết nối và thông báo công khai trên Cổng thông tin điện tử hải quan và Cổng thanh toán điện tử hải quan;",
+                    "diem": [
+                      {
+                        "kyHieu": "b",
+                        "text": "Cục Hải quan chủ động tạm ngừng hoặc chấm dứt kết nối giữa Cổng thanh toán điện tử hải quan và hệ thống trao đổi thông tin của tổ chức phối hợp thu trong các trường hợp sau: b.1) Trường hợp tổ chức phối hợp thu bị giải thể; bị thu hồi giấy chứng nhận đăng ký doanh nghiệp hoặc giấy phép thành lập hoặc giấy phép khác liên quan đến hoạt động của tổ chức; bị tuyên bố phá sản theo quy định của pháp luật thì kể từ thời điểm ban hành thông báo của cơ quan có thẩm quyền hoặc khi nhận được văn bản kiến nghị, yêu cầu của cơ quan tiến hành tố tụng hoặc cơ quan nhà nước có thẩm quyền về việc tổ chức phối hợp thu có hành vi vi phạm pháp luật nghiêm trọng trong hoạt động thanh toán, thu nộp ngân sách nhà nước, Cục Hải quan chấm dứt kết nối giữa Cổng thanh toán điện tử hải quan và hệ thống trao đổi thông tin của tổ chức phối hợp thu; b.2) Trường hợp Cục Hải quan phát hiện tổ chức phối hợp thu không đáp ứng các tiêu chuẩn kỹ thuật theo quy định tại khoản 1 Điều này; hoặc vi phạm các quy định về kết nối; hoặc thuộc trường hợp từ chối, tạm ngừng kết nối quy định tại khoản 6 Điều 55 Nghị định số 252/2026/NĐ-CP; hoặc vi phạm các quy định của pháp luật về giao dịch điện tử. Căn cứ vào mức độ vi phạm, Cục Hải quan có quyền tạm ngừng có thời hạn hoặc chấm dứt kết nối giữa Cổng thanh toán điện tử hải quan và hệ thống trao đổi thông tin của tổ chức phối hợp thu; b.3) Khi chủ động tạm ngừng hoặc chấm dứt kết nối, Cục Hải quan có văn bản gửi cho tổ chức phối hợp thu được biết và thực hiện ngừng kết nối với hệ thống trao đổi thông tin của tổ chức, đồng thời công bố công khai trên Cổng thông tin điện tử hải quan và Cổng thanh toán điện tử hải quan; b.4) Hết thời gian tạm ngừng hoặc khi tổ chức đã khắc phục vi phạm, khi có nhu cầu kết nối lại, tổ chức gửi đề nghị kết nối lại đến Cục Hải quan; trong thời hạn 05 ngày làm việc kể từ ngày nhận được đề nghị, Cục Hải quan kiểm tra và khôi phục kết nối hoặc thông báo lý do chưa khôi phục."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "so": "17",
+                "tieuDe": "Xử lý thông tin khi hệ thống của cơ quan hải quan, Kho bạc Nhà nước, tổ chức phối hợp thu gặp sự cố",
+                "text": "",
+                "khoan": [
+                  {
+                    "so": "1",
+                    "text": "Cơ quan hải quan, Kho bạc Nhà nước, tổ chức phối hợp thu phải đăng ký Email nội bộ để thông báo các thông tin liên quan đến thu nộp ngân sách nhà nước.",
+                    "diem": []
+                  },
+                  {
+                    "so": "2",
+                    "text": "Khi hệ thống gặp sự cố, các bên liên quan có trách nhiệm tìm nguyên nhân xảy ra sự cố, trong thời hạn 01 giờ làm việc kể từ thời điểm phát hiện sự cố, bên có hệ thống gặp sự cố thông báo cho các bên liên quan để xử lý.",
+                    "diem": []
+                  },
+                  {
+                    "so": "3",
+                    "text": "Căn cứ chứng từ nộp ngân sách nhà nước do người nộp thuế cung cấp và thông tin do tổ chức phối hợp thu, Kho bạc Nhà nước cung cấp, chậm nhất 30 phút cơ quan hải quan nơi quản lý khoản thu phản hồi hoặc xác nhận hoàn thành nghĩa vụ thuế cho người nộp thuế.",
+                    "diem": []
+                  },
+                  {
+                    "so": "4",
+                    "text": "Ngay sau khi khắc phục sự cố đường truyền, tổ chức phối hợp thu, Kho bạc Nhà nước truyền lại toàn bộ thông tin thu đã cấp giấy nộp tiền vào ngân sách nhà nước cho người nộp thuế sang Cổng thanh toán điện tử hải quan theo quy định.",
+                    "diem": []
+                  },
+                  {
+                    "so": "5",
+                    "text": "Khi nhận lại thông tin nộp tiền qua Cổng thanh toán điện tử hải quan, cơ quan hải quan thực hiện hạch toán trừ nợ cho người nộp thuế.",
+                    "diem": []
+                  }
+                ]
+              },
+              {
+                "so": "18",
+                "tieuDe": "Đối chiếu số liệu và xử lý sai, sót trong đối chiếu giữa cơ quan hải quan với tổ chức phối hợp thu",
+                "text": "",
+                "khoan": [
+                  {
+                    "so": "1",
+                    "text": "Nội dung đối chiếu a) Đối chiếu chi tiết thông tin chứng từ nộp ngân sách nhà nước, chứng từ nộp vào tài khoản thu phí, lệ phí với đầy đủ các chỉ tiêu thông tin trên thông điệp nộp tiền;",
+                    "diem": [
+                      {
+                        "kyHieu": "b",
+                        "text": "Đối chiếu tổng số chứng từ nộp ngân sách nhà nước, chứng từ nộp phí hải quan, lệ phí hàng hóa, phương tiện vận tải quá cảnh, tổng số tiền theo mục lục ngân sách nhà nước hoặc loại phí, lệ phí, chi tiết theo cơ quan hải quan, Kho bạc Nhà nước khu vực hoặc chi tiết theo cơ quan quản lý; bảng kê đối chiếu;"
+                      },
+                      {
+                        "kyHieu": "c",
+                        "text": "Đối chiếu chi tiết thông tin bảo lãnh thuế (bao gồm các thông tin của thông điệp bảo lãnh riêng và bảo lãnh chung) với đầy đủ các chỉ tiêu ghi trên thư bảo lãnh thuế theo quy định của Luật số 108/2025/QH15, Luật số 107/2016/QH13;"
+                      },
+                      {
+                        "kyHieu": "d",
+                        "text": "Đối chiếu tổng số các loại bảo lãnh thuế, tổng số tiền, chi tiết theo cơ quan hải quan;"
+                      },
+                      {
+                        "kyHieu": "đ",
+                        "text": "Bảng kê thông tin đối chiếu thực hiện theo Mẫu số 03/BKĐC-NS (đối với tiền thuế) hoặc Mẫu số 04/BKĐC-PHI (đối với tiền phí) ban hành kèm theo Thông tư này."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "2",
+                    "text": "Phạm vi đối chiếu a) Cục Hải quan và trụ sở chính của tổ chức phối hợp thu thực hiện đối chiếu toàn bộ thông tin, trao đổi thông tin qua Cổng thanh toán điện tử hải quan với hệ thống của tổ chức phối hợp thu;",
+                    "diem": [
+                      {
+                        "kyHieu": "b",
+                        "text": "Thông tin đối chiếu là toàn bộ thông tin giấy nộp tiền vào ngân sách nhà nước, giấy nộp tiền vào tài khoản phí chờ nộp ngân sách nhà nước của cơ quan hải quan mở tại Kho bạc Nhà nước, thông tin bảo lãnh thuế phát sinh từ 16 giờ 00 phút ngày làm việc liền trước đến 16 giờ 00 phút của ngày làm việc tính theo giờ của Cổng thanh toán điện tử hải quan."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "3",
+                    "text": "Phương thức đối chiếu: cơ quan hải quan và tổ chức phối hợp thu thực hiện đối chiếu, trao đổi thông tin bằng phương thức điện tử qua Cổng thanh toán điện tử hải quan. Trường hợp có phát sinh chênh lệch, hai bên phối hợp để xử lý.",
+                    "diem": []
+                  },
+                  {
+                    "so": "4",
+                    "text": "Thời điểm đối chiếu a) Đối chiếu hằng ngày: được thực hiện sau 16 giờ 00 phút của ngày đối chiếu. Nội dung đối chiếu theo quy định tại khoản 1 Điều này. Trường hợp thời điểm đối chiếu vào ngày nghỉ, ngày lễ nếu có chênh lệch thì các bên phải xử lý vào ngày làm việc tiếp theo;",
+                    "diem": [
+                      {
+                        "kyHieu": "b",
+                        "text": "Ngày cuối năm phải đối chiếu toàn bộ thông tin giấy nộp tiền vào ngân sách nhà nước phát sinh đến 23 giờ 59 phút 59 giây của ngày đó tính theo giờ của Cổng thanh toán điện tử hải quan."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "5",
+                    "text": "Xử lý kết quả thông tin đối chiếu a) Trường hợp thông tin đối chiếu khớp đúng: cơ quan hải quan xác nhận với tổ chức phối hợp thu qua Cổng thanh toán điện tử hải quan;",
+                    "diem": [
+                      {
+                        "kyHieu": "b",
+                        "text": "Trường hợp thông tin đối chiếu chưa khớp đúng: các bên phải rà soát, phối hợp xác định nguyên nhân và xử lý đến khi khớp đúng;"
+                      },
+                      {
+                        "kyHieu": "c",
+                        "text": "Trường hợp đã nhận được thông tin chứng từ nộp ngân sách nhà nước do tổ chức phối hợp thu truyền đến, sau 03 ngày làm việc kể từ ngày nhận được thông tin mà chưa nhận được thông tin giấy nộp tiền vào ngân sách nhà nước do Kho bạc Nhà nước chuyển đến thì xử lý như sau: c.1) Cơ quan hải quan thông báo cho tổ chức phối hợp thu về việc không nhận được thông tin giấy nộp tiền từ Kho bạc Nhà nước; c.2) Tổ chức phối hợp thu có trách nhiệm làm rõ nguyên nhân chưa chuyển thông tin thu sang Kho bạc Nhà nước, giải trình với cơ quan hải quan về việc chưa chuyển thông tin thu sang Kho bạc Nhà nước, thực hiện nộp tiền thuế và tiền chậm nộp (nếu phát sinh lỗi do nguyên nhân chủ quan của tổ chức phối hợp thu) trên số tiền chậm chuyển theo quy định tại điểm a.3, điểm a.4 khoản 1 Điều 61 Nghị định số 252/2026/NĐ-CP, khắc phục hậu quả vi phạm do mình gây ra."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "6",
+                    "text": "Xử lý đối chiếu thông tin nộp tiền giữa tổ chức phối hợp thu đã truyền qua Cổng thanh toán điện tử hải quan với bảng kê chứng từ nộp ngân sách nhà nước của Kho bạc Nhà nước a) Hằng ngày, cơ quan hải quan rà soát các khoản thu của tổ chức phối hợp thu đã truyền qua Cổng thanh toán điện tử hải quan, được hạch toán thanh khoản nợ đối chiếu với bảng kê thông tin giấy nộp tiền do Kho bạc Nhà nước chuyển để xác định các khoản tiền do tổ chức phối hợp thu chậm chuyển; thông báo cho tổ chức phối hợp thu các chứng từ không nhận được thông tin thu ngân sách nhà nước từ Kho bạc Nhà nước. Cơ quan hải quan phối hợp với các đầu mối của tổ chức phối hợp thu kiểm tra chứng từ nộp ngân sách nhà nước do người nộp thuế lập khi hệ thống các bên gặp sự cố;",
+                    "diem": [
+                      {
+                        "kyHieu": "b",
+                        "text": "Các chi nhánh của tổ chức phối hợp thu nơi chuyển tiền có trách nhiệm phối hợp với cơ quan hải quan để xử lý việc chậm chuyển tiền vào ngân sách nhà nước. Đối với số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt mà chậm nộp hoặc nộp không đầy đủ vào ngân sách nhà nước do lỗi của tổ chức phối hợp thu thì tổ chức đó phải chịu trách nhiệm nộp tiền chậm nộp theo quy định tại điểm h khoản 2 Điều 40 Luật số 108/2025/QH15 và điểm a.4 khoản 1 Điều 61 Nghị định số 252/2026/NĐ-CP;"
+                      },
+                      {
+                        "kyHieu": "c",
+                        "text": "Trường hợp tổ chức phối hợp thu vi phạm thời gian chuyển tiền theo quy định tại điểm a.3 khoản 1 Điều 61 Nghị định số 252/2026/NĐ-CP, đã được cơ quan hải quan thông báo nhắc nhở nhưng không khắc phục thì Cục Hải quan chính thức thông báo tạm ngừng hoặc chấm dứt việc kết nối theo quy định tại điểm b khoản 6 Điều 16 Thông tư này."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "7",
+                    "text": "Các chi nhánh của tổ chức chưa phối hợp thu nơi thực hiện yêu cầu của người nộp thuế có trách nhiệm phối hợp với ngân hàng ủy nhiệm thu hoặc Kho bạc Nhà nước để thực hiện tra soát và điều chỉnh sai, sót các thông tin trên chứng từ nộp ngân sách nhà nước đã chuyển đến Cổng thanh toán điện tử hải quan. Trường hợp tổ chức chưa phối hợp thu chưa chuyển hoặc chậm chuyển khoản thu, nộp sang Kho bạc Nhà nước thì thực hiện theo quy định tại tiết c.2 điểm c khoản 5 Điều này.",
+                    "diem": []
+                  }
+                ]
+              },
+              {
+                "so": "19",
+                "tieuDe": "Thực hiện tra soát, điều chỉnh thông tin hạch toán thu, nộp ngân sách nhà nước và xử lý sai, sót giữa các bên liên quan",
+                "text": "",
+                "khoan": [
+                  {
+                    "so": "1",
+                    "text": "Nguyên tắc xử lý sai, sót a) Sai, sót phát sinh tại đơn vị nào, đơn vị đó phải chịu trách nhiệm và chủ động xác định nguyên nhân sai, sót, khắc phục hậu quả, đồng thời gửi tra soát điện tử hoặc thông báo bằng văn bản đến các đơn vị liên quan để phối hợp, xử lý theo quy định;",
+                    "diem": [
+                      {
+                        "kyHieu": "b",
+                        "text": "Các khoản chuyển tiền thừa, tiền thiếu so với chứng từ nộp ngân sách nhà nước của người nộp thuế được xử lý theo quy định về sai, sót phát sinh trong quá trình hạch toán. Các trường hợp chuyển thừa tiền và đề nghị hoàn trả phải đảm bảo không ảnh hưởng đến tờ khai đã được cơ quan hải quan hạch toán trừ nợ, xác nhận hoàn thành nghĩa vụ về thuế và thông quan hoặc giải phóng hàng hóa;"
+                      },
+                      {
+                        "kyHieu": "c",
+                        "text": "Trong mọi trường hợp điều chỉnh, khi chứng từ thu, nộp ngân sách nhà nước đã được Kho bạc Nhà nước truyền sang cơ quan hải quan, thì các chứng từ điều chỉnh hoặc trả lại chứng từ có liên quan phải truyền cho cơ quan hải quan để hạch toán theo dõi số thu ngân sách nhà nước theo quy định;"
+                      },
+                      {
+                        "kyHieu": "d",
+                        "text": "Trường hợp tổ chức phối hợp thu, tổ chức chưa phối hợp thu sai, sót chuyển thừa tiền so với yêu cầu của người nộp thuế và cơ quan hải quan chưa sử dụng thông tin chuyển thừa tiền để hạch toán, trừ nợ, xác nhận hoàn thành nghĩa vụ thuế thì tổ chức đó có trách nhiệm gửi đề nghị tra soát tới cơ quan hải quan và Kho bạc Nhà nước về việc chuyển thừa tiền. Cơ quan hải quan kiểm tra thông tin đề nghị tra soát và gửi thông tin số tiền chuyển thừa gửi Kho bạc Nhà nước để phối hợp xử lý, hoàn trả theo quy định;"
+                      },
+                      {
+                        "kyHieu": "đ",
+                        "text": "Các tổ chức nơi chuyển tiền phát sinh sai, sót, chậm chuyển tiền vào ngân sách nhà nước phải chịu trách nhiệm và chủ động xác định nguyên nhân sai, sót, khắc phục hậu quả với ngân sách nhà nước, đồng thời gửi thư tra soát hoặc thông báo đến cơ quan hải quan, ngân hàng ủy nhiệm thu để phối hợp, xử lý;"
+                      },
+                      {
+                        "kyHieu": "e",
+                        "text": "Trường hợp thông tin bảo lãnh có sai, sót phải điều chỉnh, tổ chức tín dụng, chi nhánh ngân hàng nước ngoài phải gửi thông tin sửa đổi, bổ sung thư bảo lãnh hoặc phát hành thư bảo lãnh mới thay thế thư bảo lãnh đã hủy có sai, sót liên quan đến số tiền bảo lãnh. Thư bảo lãnh mới phải bảo đảm đầy đủ nội dung theo quy định, đồng thời hiệu lực thực hiện phải bao trùm hiệu lực của thư bảo lãnh đã bị thay thế, số tiền phải bằng hoặc lớn hơn số tiền thuế đã thực hiện bảo lãnh."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "2",
+                    "text": "Trách nhiệm của người nộp thuế a) Khi người nộp thuế phát hiện thông tin kê khai trên chứng từ nộp ngân sách nhà nước có sai, sót hoặc được cơ quan hải quan thông báo về việc nộp nhầm, người nộp thuế có trách nhiệm lập giấy đề nghị điều chỉnh thu ngân sách nhà nước gửi cơ quan hải quan kiểm tra, điều chỉnh theo quy định tại Điều 20 Thông tư này;",
+                    "diem": [
+                      {
+                        "kyHieu": "b",
+                        "text": "Trường hợp tổ chức phối hợp thu, tổ chức chưa phối hợp thu chuyển thừa tiền so với yêu cầu của người nộp thuế; người nộp thuế phối hợp với tổ chức thu, nộp tiền vào ngân sách nhà nước gửi đề nghị tra soát đến cơ quan hải quan nơi nhận được số tiền chuyển thừa để kiểm tra, xử lý theo quy định tại điểm d khoản 1 Điều này;"
+                      },
+                      {
+                        "kyHieu": "c",
+                        "text": "Người nộp thuế có trách nhiệm phối hợp với cơ quan hải quan, tổ chức tín dụng, chi nhánh ngân hàng nước ngoài, tổ chức phối hợp thu, tổ chức chưa phối hợp thu, Kho bạc Nhà nước xử lý khi có sai, sót chứng từ nộp ngân sách nhà nước."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "3",
+                    "text": "Trách nhiệm của tổ chức chưa phối hợp thu Tổ chức chưa phối hợp thu đã chuyển tiền và thông tin nộp ngân sách nhà nước sang ngân hàng ủy nhiệm thu hoặc Kho bạc Nhà nước, trường hợp phát hiện sai, sót thì phối hợp với đơn vị nhận tiền để thực hiện tra soát và điều chỉnh sai, sót.",
+                    "diem": []
+                  },
+                  {
+                    "so": "4",
+                    "text": "Trách nhiệm của tổ chức phối hợp thu a) Tổ chức phối hợp thu đã chuyển tiền và thông tin nộp ngân sách nhà nước sang ngân hàng ủy nhiệm thu, trường hợp phát hiện sai, sót thì lập thư tra soát gửi ngân hàng ủy nhiệm thu hoặc Kho bạc Nhà nước để thực hiện tra soát và điều chỉnh sai, sót;",
+                    "diem": [
+                      {
+                        "kyHieu": "b",
+                        "text": "Trường hợp tổ chức phối hợp thu đã chuyển tiền và chuyển thông tin nộp ngân sách nhà nước sang ngân hàng ủy nhiệm thu hoặc tài khoản của Kho bạc Nhà nước qua kênh thanh toán liên ngân hàng, đồng thời chuyển thông tin nộp tiền sang Cổng thanh toán điện tử hải quan và đã được hạch toán, trừ nợ, xác nhận hoàn thành nghĩa vụ thuế, trường hợp phát hiện ra sai, sót thì tổ chức phối hợp thu gửi tra soát đến cơ quan hải quan xác nhận thông tin thu ngân sách nhà nước, đồng thời gửi ngân hàng ủy nhiệm thu hoặc Kho bạc Nhà nước để thực hiện tra soát và điều chỉnh sai, sót đảm bảo không ảnh hưởng đến xử lý nợ của lô hàng đã được thông quan;"
+                      },
+                      {
+                        "kyHieu": "c",
+                        "text": "Trường hợp tổ chức phối hợp thu chuyển thừa tiền so với yêu cầu của người nộp thuế, tổ chức phối hợp thu gửi tra soát xác nhận khoản tiền chuyển thừa đến cơ quan hải quan để kiểm tra, xử lý theo quy định tại điểm b, điểm d khoản 1 Điều này."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "5",
+                    "text": "Trách nhiệm của ngân hàng ủy nhiệm thu a) Ngân hàng ủy nhiệm thu đã chuyển tiền và thông tin nộp ngân sách nhà nước sang Kho bạc Nhà nước, trường hợp phát hiện ra sai, sót thì lập thư tra soát gửi Kho bạc Nhà nước để thực hiện tra soát và điều chỉnh sai, sót;",
+                    "diem": [
+                      {
+                        "kyHieu": "b",
+                        "text": "Khi nhận được thư tra soát của tổ chức phối hợp thu, tổ chức chưa phối hợp thu, ngân hàng ủy nhiệm thu thực hiện tra soát; đồng thời gửi thông tin đã điều chỉnh cho Kho bạc Nhà nước để điều chỉnh sai, sót;"
+                      },
+                      {
+                        "kyHieu": "c",
+                        "text": "Trường hợp ngân hàng ủy nhiệm thu chuyển tiền, đồng thời chuyển thông tin nộp ngân sách nhà nước sang Cổng thanh toán điện tử hải quan và được hạch toán, trừ nợ, xác nhận hoàn thành nghĩa vụ thuế, trường hợp phát hiện ra sai, sót thì lập thư tra soát gửi cơ quan hải quan nơi có khoản thu xác nhận thông tin thu ngân sách nhà nước. Kho bạc Nhà nước căn cứ tra soát của cơ quan hải quan để thực hiện điều chỉnh sai, sót;"
+                      },
+                      {
+                        "kyHieu": "d",
+                        "text": "Trường hợp ngân hàng ủy nhiệm thu sai, sót chuyển thừa tiền so với yêu cầu của người nộp thuế hoặc tổ chức phối hợp thu, tổ chức chưa phối hợp thu gửi thông tin tra soát đến cơ quan hải quan nơi có khoản nộp thừa và Kho bạc Nhà nước đề nghị xác nhận khoản tiền đã chuyển thừa; cơ quan hải quan nơi có khoản nộp thừa kiểm tra, xử lý theo quy định tại điểm d khoản 1 Điều này."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "6",
+                    "text": "Trách nhiệm của cơ quan hải quan a) Khi cơ quan hải quan phát hiện sai, sót từ thông tin của Kho bạc Nhà nước chuyển đến, nếu thông tin được Kho bạc Nhà nước hạch toán, cơ quan hải quan đã hạch toán, trừ nợ, xác nhận hoàn thành nghĩa vụ thuế, thông quan hàng hóa hoặc đã hạch toán thu nộp tiền thuế thì cơ quan hải quan lập giấy đề nghị điều chỉnh gửi Kho bạc Nhà nước và cơ quan hải quan nơi người nộp thuế nộp nhầm để điều chỉnh các thông tin hạch toán thu nộp tiền thuế. Trường hợp nhận bảng kê chứng từ nộp ngân sách nhà nước từ Kho bạc Nhà nước nhưng sai cơ quan thu, sai Kho bạc Nhà nước nơi giữ tài khoản, cơ quan hải quan nơi nhận bảng kê chứng từ nộp ngân sách nhà nước thực hiện tra soát, có văn bản gửi Kho bạc Nhà nước đề nghị điều chỉnh chứng từ thu, nộp ngân sách nhà nước về đúng cơ quan thu, đúng Kho bạc Nhà nước nơi giữ tài khoản theo quy định tại điểm a, điểm c khoản 1 Điều này;",
+                    "diem": [
+                      {
+                        "kyHieu": "b",
+                        "text": "Căn cứ thư tra soát đối với tài khoản chờ xử lý các khoản thu của cơ quan hải quan tại Kho bạc Nhà nước, cơ quan hải quan xác định, bổ sung thông tin hạch toán thu nộp tiền thuế vào thư tra soát và gửi Kho bạc Nhà nước để điều chỉnh các thông tin hạch toán thu nộp tiền thuế;"
+                      },
+                      {
+                        "kyHieu": "c",
+                        "text": "Trường hợp tổ chức phối hợp thu, tổ chức chưa phối hợp thu sai, sót chuyển thừa tiền so với yêu cầu của người nộp thuế, trên cơ sở xác nhận của cơ quan hải quan nơi nhận khoản thu ngân sách nhà nước, tổ chức đó gửi đề nghị tra soát, hoàn trả đến Kho bạc Nhà nước."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "7",
+                    "text": "Trách nhiệm của Kho bạc Nhà nước a) Khi đã hạch toán thu nộp ngân sách nhà nước và chuyển thông tin thu nộp sang cơ quan hải quan, trường hợp phát hiện sai, sót thì Kho bạc Nhà nước có trách nhiệm điều chỉnh thông tin và gửi chứng từ điều chỉnh sang cơ quan hải quan để cơ quan thu điều chỉnh thông tin quản lý đảm bảo không ảnh hưởng đến xử lý nợ của lô hàng đã được thông quan;",
+                    "diem": [
+                      {
+                        "kyHieu": "b",
+                        "text": "Khi nhận được đề nghị tra soát từ các cơ quan, tổ chức liên quan (cơ quan hải quan, ngân hàng ủy nhiệm thu, tổ chức phối hợp thu, tổ chức chưa phối hợp thu), Kho bạc Nhà nước rà soát, phản hồi kết quả tra soát với cơ quan đề nghị tra soát. Trường hợp có liên quan đến khoản thu do cơ quan hải quan quản lý, Kho bạc Nhà nước gửi thông tin đến cơ quan hải quan để điều chỉnh thông tin thu nộp ngân sách nhà nước;"
+                      },
+                      {
+                        "kyHieu": "c",
+                        "text": "Kho bạc Nhà nước có trách nhiệm lập thư tra soát các khoản thu đã hạch toán vào tài khoản chờ xử lý của cơ quan hải quan để cơ quan hải quan bổ sung thông tin hạch toán thu nộp ngân sách nhà nước;"
+                      },
+                      {
+                        "kyHieu": "d",
+                        "text": "Trường hợp tổ chức phối hợp thu, tổ chức chưa phối hợp thu chuyển thừa tiền so với yêu cầu của người nộp thuế, căn cứ thông tin tra soát do cơ quan hải quan gửi, Kho bạc Nhà nước thực hiện hoàn trả theo quy định."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "8",
+                    "text": "Trường hợp hệ thống của các bên đáp ứng tra soát bằng phương thức điện tử, tổ chức phối hợp thu chuyển thừa tiền so với yêu cầu của người nộp thuế, các đơn vị liên quan thực hiện:",
+                    "diem": [
+                      {
+                        "kyHieu": "a",
+                        "text": "Tổ chức phối hợp thu gửi đề nghị tra soát qua Cổng thanh toán điện tử hải quan;"
+                      },
+                      {
+                        "kyHieu": "b",
+                        "text": "Cơ quan hải quan gửi tra soát đến Kho bạc Nhà nước để phối hợp tra soát, xử lý điều chỉnh khoản thu ngân sách nhà nước;"
+                      },
+                      {
+                        "kyHieu": "c",
+                        "text": "Kho bạc Nhà nước căn cứ đề nghị của tổ chức phối hợp thu và kết quả tra soát do cơ quan hải quan gửi qua Cổng thanh toán điện tử hải quan thực hiện điều chỉnh theo quy định."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "so": "20",
+                "tieuDe": "Trao đổi, xử lý thông tin giữa người nộp thuế với cơ quan hải quan",
+                "text": "",
+                "khoan": [
+                  {
+                    "so": "1",
+                    "text": "Lập, gửi hồ sơ đề nghị tra soát thông tin nộp thuế của người nộp thuế với cơ quan hải quan Hồ sơ đề nghị tra soát gồm:",
+                    "diem": [
+                      {
+                        "kyHieu": "a",
+                        "text": "Lập đề nghị tra soát thông tin nộp thuế của người nộp thuế với cơ quan hải quan theo Mẫu số 05/ĐNTS ban hành kèm theo Thông tư này;"
+                      },
+                      {
+                        "kyHieu": "b",
+                        "text": "Tài liệu chứng minh (nếu có): bản sao chứng từ nộp ngân sách nhà nước của người nộp thuế (nếu nộp nhầm cơ quan thu), thông báo, chứng từ có liên quan."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "2",
+                    "text": "Người nộp thuế lập hồ sơ đề nghị tra soát, điều chỉnh chứng từ nộp ngân sách nhà nước trên Cổng thanh toán điện tử hải quan, ký số và gửi cho cơ quan hải quan. Trường hợp Cổng thanh toán điện tử hải quan gặp sự cố hoặc người nộp thuế là cá nhân chưa được cấp chứng thư chữ ký số, người nộp thuế gửi văn bản đề nghị điều chỉnh chứng từ và chứng từ, tài liệu có liên quan đến cơ quan hải quan.",
+                    "diem": []
+                  },
+                  {
+                    "so": "3",
+                    "text": "Xử lý và thông báo kết quả giải quyết hồ sơ đề nghị tra soát:",
+                    "diem": [
+                      {
+                        "kyHieu": "a",
+                        "text": "Xử lý hồ sơ đề nghị tra soát a.1) Trong thời hạn 01 ngày làm việc kể từ ngày tiếp nhận hồ sơ đề nghị tra soát, cơ quan hải quan gửi Thông báo giải quyết hồ sơ theo Mẫu số 06/TBTS ban hành kèm theo Thông tư này; a.2) Trong quá trình giải quyết hồ sơ đề nghị tra soát còn thiếu thông tin cần giải trình, bổ sung tài liệu thì cơ quan hải quan gửi Thông báo giải trình, bổ sung thông tin, tài liệu cho người nộp thuế. Trong thời hạn 05 ngày kể từ ngày nhận được Thông báo, người nộp thuế giải trình, bổ sung; quá thời hạn này mà người nộp thuế không giải trình, bổ sung thì cơ quan hải quan thông báo không điều chỉnh thông tin theo quy định tại điểm b.3 khoản này;"
+                      },
+                      {
+                        "kyHieu": "b",
+                        "text": "Trả kết quả giải quyết hồ sơ đề nghị tra soát Trong thời hạn 03 ngày làm việc kể từ ngày nhận được đủ hồ sơ đề nghị tra soát của người nộp thuế, cơ quan hải quan đối chiếu thông tin đề nghị tra soát của người nộp thuế với dữ liệu trên Hệ thống xử lý dữ liệu điện tử hải quan và xử lý như sau: b.1) Trường hợp điều chỉnh số tờ khai, năm đăng ký (nhưng không thay đổi mục lục ngân sách nhà nước hoặc cơ quan hải quan), cơ quan hải quan kiểm tra, xử lý trên hệ thống kế toán thuế tập trung và phản hồi thông tin qua Hệ thống xử lý dữ liệu điện tử hải quan hoặc thông báo cho người nộp thuế theo Mẫu số 06/TBTS ban hành kèm theo Thông tư này. b.2) Trường hợp điều chỉnh chứng từ của người nộp thuế thì cơ quan hải quan lập đề nghị điều chỉnh thu ngân sách nhà nước theo Mẫu số C1-07a/NS hoặc Mẫu số C1-07b/NS ban hành kèm theo Thông tư số 77/2017/TT-BTC của Bộ trưởng Bộ Tài chính hướng dẫn chế độ kế toán ngân sách nhà nước và hoạt động nghiệp vụ Kho bạc Nhà nước được sửa đổi, bổ sung bởi Thông tư số 19/2020/TT-BTC gửi Kho bạc Nhà nước để đề nghị điều chỉnh. Căn cứ thông tin chứng từ điều chỉnh của Kho bạc Nhà nước gửi đến qua Hệ thống xử lý dữ liệu điện tử hải quan, cơ quan hải quan hạch toán trên hệ thống kế toán thuế tập trung, điều chỉnh số tiền chậm nộp tăng hoặc giảm phát sinh của khoản điều chỉnh (nếu có) và phản hồi thông tin qua Hệ thống xử lý dữ liệu điện tử hải quan hoặc thông báo cho người nộp thuế theo Mẫu số 06/TBTS ban hành kèm theo Thông tư này; b.3) Trường hợp nội dung đề nghị điều chỉnh chứng từ của người nộp thuế chưa đủ cơ sở để điều chỉnh thông tin, cơ quan hải quan thông báo cho người nộp thuế việc không điều chỉnh thông tin thu ngân sách nhà nước và ghi rõ lý do."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "so": "21",
+                "tieuDe": "Thực hiện tra soát, điều chỉnh thông tin và xử lý sai, sót bảo lãnh tiền thuế trong đối chiếu giữa các bên liên quan",
+                "text": "",
+                "khoan": [
+                  {
+                    "so": "1",
+                    "text": "Nguyên tắc xử lý sai, sót thực hiện theo quy định tại khoản 1 Điều 19 Thông tư này.",
+                    "diem": []
+                  },
+                  {
+                    "so": "2",
+                    "text": "Trách nhiệm của người nộp thuế Khi phát hiện thông tin bảo lãnh sai, sót do tổ chức tín dụng, chi nhánh ngân hàng nước ngoài phát hành (sau đây gọi là tổ chức phát hành bảo lãnh), người nộp thuế thực hiện:",
+                    "diem": [
+                      {
+                        "kyHieu": "a",
+                        "text": "Đề nghị với cơ quan hải quan kiểm tra lại thông tin bảo lãnh do tổ chức phát hành bảo lãnh đã chuyển cho cơ quan hải quan;"
+                      },
+                      {
+                        "kyHieu": "b",
+                        "text": "Thông báo với tổ chức phát hành bảo lãnh về sai lệch thông tin bảo lãnh, đề nghị tổ chức phát hành bảo lãnh sửa đổi, bổ sung hoặc thay thế thư bảo lãnh."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "3",
+                    "text": "Trách nhiệm của tổ chức phát hành bảo lãnh Tổ chức phát hành bảo lãnh có trách nhiệm kiểm tra lại thông tin bảo lãnh đã phát hành hoặc do cơ quan hải quan hoặc người nộp thuế thông báo phát hiện có sai, sót và thực hiện:",
+                    "diem": [
+                      {
+                        "kyHieu": "a",
+                        "text": "Trường hợp sai, sót giữa thông tin thư bảo lãnh đã cung cấp cho người nộp thuế với thông tin bảo lãnh gửi sang cơ quan hải quan thì cung cấp lại chính xác thông tin thư bảo lãnh gửi người nộp thuế để khai báo;"
+                      },
+                      {
+                        "kyHieu": "b",
+                        "text": "Trường hợp sai, sót về nội dung thư bảo lãnh đã phát hành thì gửi thông điệp sửa đổi, bổ sung thư bảo lãnh hoặc phát hành thư bảo lãnh mới thay thế thư bảo lãnh đã hủy bảo đảm theo đúng quy định tại điểm e khoản 1 Điều 19 Thông tư này."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "4",
+                    "text": "Trách nhiệm của cơ quan hải quan a) Trường hợp người nộp thuế phát hiện sai, sót thông tin bảo lãnh do tổ chức phát hành bảo lãnh phát hành, cơ quan hải quan hỗ trợ người nộp thuế kiểm tra, xác định các thông tin bảo lãnh sai lệch;",
+                    "diem": [
+                      {
+                        "kyHieu": "b",
+                        "text": "Kiểm tra thông điệp đề nghị hủy bảo lãnh, trường hợp chấp nhận hủy bảo lãnh điện tử thì thực hiện hủy bảo lãnh và tiếp nhận bảo lãnh mới bảo đảm theo đúng quy định tại điểm e khoản 1 Điều 19 Thông tư này."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "so": "III",
+            "tieuDe": "TỔ CHỨC THỰC HIỆN",
+            "dieu": [
+              {
+                "so": "22",
+                "tieuDe": "Hiệu lực thi hành",
+                "text": "",
+                "khoan": [
+                  {
+                    "so": "1",
+                    "text": "Thông tư này có hiệu lực thi hành kể từ ngày 07 tháng 02 năm 2027.",
+                    "diem": []
+                  },
+                  {
+                    "so": "2",
+                    "text": "Thông tư này thay thế các thông tư:",
+                    "diem": [
+                      {
+                        "kyHieu": "a",
+                        "text": "Thông tư số 184/2015/TT-BTC ngày 17 tháng 11 năm 2015 của Bộ trưởng Bộ Tài chính quy định thủ tục về kê khai, bảo lãnh tiền thuế, thu nộp tiền thuế, tiền chậm nộp, tiền phạt, tiền phí, lệ phí các khoản thu khác, đối với hàng hóa xuất khẩu, nhập khẩu, quá cảnh và phương tiện xuất cảnh, nhập cảnh, quá cảnh;"
+                      },
+                      {
+                        "kyHieu": "b",
+                        "text": "Thông tư số 51/2025/TT-BTC ngày 24 tháng 6 năm 2025 của Bộ trưởng Bộ Tài chính quy định thủ tục về giao dịch điện tử trong lĩnh vực thuế đối với hàng hóa xuất khẩu, nhập khẩu, quá cảnh và phương tiện vận tải xuất cảnh, nhập cảnh, quá cảnh."
+                      }
+                    ]
+                  },
+                  {
+                    "so": "3",
+                    "text": "Tổ chức đã tham gia phối hợp thu với cơ quan hải quan trước thời điểm Thông tư này có hiệu lực thi hành thì tiếp tục thực hiện phối hợp thu theo thỏa thuận đã ký, không phải thực hiện lại thủ tục kết nối quy định tại khoản 3, khoản 4 Điều 16 Thông tư này.",
+                    "diem": []
+                  },
+                  {
+                    "so": "4",
+                    "text": "Trường hợp thư bảo lãnh đã phát hành, hồ sơ đề nghị tra soát, hồ sơ đề nghị kết nối đã nộp trước ngày Thông tư này có hiệu lực thì tiếp tục thực hiện theo quy định tại văn bản quy phạm pháp luật có hiệu lực tại thời điểm phát hành thư bảo lãnh hoặc nộp hồ sơ.",
+                    "diem": []
+                  },
+                  {
+                    "so": "5",
+                    "text": "Chữ ký số người nộp thuế đã đăng ký với cơ quan hải quan trước ngày Thông tư này có hiệu lực tiếp tục được sử dụng, không phải đăng ký lại theo quy định tại khoản 2 Điều 6 Thông tư này.",
+                    "diem": []
+                  },
+                  {
+                    "so": "6",
+                    "text": "Trong quá trình thực hiện, trường hợp các văn bản quy phạm pháp luật được viện dẫn tại Thông tư này được sửa đổi, bổ sung, thay thế thì áp dụng theo văn bản sửa đổi, bổ sung, thay thế đó./. Nơi nhận: - Ban Bí thư Trung ương Đảng; - Thủ tướng Chính phủ, các Phó TTCP; - Văn phòng TW Đảng và các Ban của Đảng; - Văn phòng Tổng Bí thư; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - Tòa án nhân dân tối cao; - Kiểm toán nhà nước; - Các Bộ, cơ quan ngang Bộ; - Hội đồng Dân tộc; - Các Ủy ban của Quốc hội; - HĐND, UBND tỉnh, thành phố trực thuộc TW; - Liên đoàn Thương mại và Công nghiệp Việt Nam; - Cục Kiểm tra văn bản và Tổ chức thi hành pháp luật (Bộ Tư pháp); - Các Hải quan khu vực; - Thuế các tỉnh, thành phố trực thuộc trung ương; Kho bạc Nhà nước khu vực; - Cơ sở dữ liệu quốc gia về pháp luật; - Công báo; - Cổng Thông tin điện tử của Chính phủ; - Cổng Thông tin điện tử Bộ Tài chính; - Cổng Thông tin điện tử của Cục Hải quan; - Các đơn vị thuộc Bộ Tài chính; - Lưu: VT, CHQ (50b). KT. BỘ TRƯỞNG THỨ TRƯỞNG Nguyễn Đức Chi Mẫu số: 01/KNNT-TTĐT (Ban hành kèm theo Thông tư số 192/2026/TT-BTC ngày 25 tháng 12 năm 2026 của Bộ trưởng Bộ Tài chính) NGÂN HÀNG/TỔ CHỨC... ------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- Số: ........./VB-ĐN Về việc <đề nghị kết nối với Cổng thanh toán điện tử hải quan> ......., ngày ... tháng ... năm ..... Kính gửi: Cục Hải quan <1. Trường hợp đề nghị kết nối với Cổng thanh toán điện tử hải quan> Căn cứ <Quy định của NHNN; Quy định về giao dịch điện tử; Quy định về thu, nộp NSNN; Quy định về quản lý thuế...hiện hành> Căn cứ tiêu chuẩn kỹ thuật kết nối được công khai trên Cổng thông tin điện tử hải quan, Cổng thanh toán điện tử hải quan cập nhật đến ngày …/…/…… <Tên ngân hàng/tổ chức> nhận thấy có thể đáp ứng các quy định và tiêu chuẩn kỹ thuật kết nối do Cục Hải quan công khai, cụ thể: …………………………………………………………………………………… …………………………………………………………………………………… Bằng văn bản này, <Tên ngân hàng/tổ chức> đề nghị cơ quan hải quan thực hiện kiểm tra các tài liệu, hồ sơ gửi kèm theo để có thông báo cho chúng tôi về việc hồ sơ bảo đảm hoặc chưa bảo đảm các điều kiện về kết nối với Cổng thanh toán điện tử hải quan. Trường hợp cơ quan hải quan cần bổ sung thông tin, đề nghị liên hệ với: - Ông/Bà: - Chức vụ: - Địa chỉ thư điện tử: - Số điện thoại liên hệ: <Tên ngân hàng/tổ chức> cam kết tuân thủ các quy định, quy trình trong việc thực hiện phối hợp thu NSNN. <2. Trường hợp thay đổi, bổ sung thông tin đã ký thỏa thuận> Căn cứ văn bản thỏa thuận kết nối với Cổng thanh toán điện tử hải quan <số/ngày văn bản thỏa thuận>, <Tên ngân hàng/tổ chức> có thay đổi, bổ sung một số thông tin cụ thể: …………………………………………………………………………………… …………………………………………………………………………………… Bằng văn bản này, <Tên ngân hàng/tổ chức> đề nghị cơ quan hải quan thực hiện kiểm tra các tài liệu, hồ sơ gửi kèm theo để thực hiện các thủ tục cập nhật thông tin hoặc ký thỏa thuận bổ sung. Trường hợp cơ quan hải quan cần bổ sung thông tin, đề nghị liên hệ với: - Ông/Bà: - Chức vụ: - Địa chỉ thư điện tử: - Số điện thoại liên hệ: Trân trọng./. Nơi nhận: - < Ngân hàng, tổ chức >; - Lưu: ........ NGÂN HÀNG/TỔ CHỨC...... Ghi chú: - Các nội dung ở trong dấu <> chỉ là ví dụ hoặc giải thích. Chọn trường hợp 1 hoặc 2; - Mẫu này được sử dụng cho cả trường hợp nộp hồ sơ trực tiếp, qua dịch vụ bưu chính và thực hiện thủ tục hành chính trên môi trường điện tử. Mẫu số: 02/TBKN-TTĐT (Ban hành kèm theo Thông tư số 192/2026/TT-BTC ngày 25 tháng 12 năm 2026 của Bộ trưởng Bộ Tài chính) BỘ TÀI CHÍNH CỤC HẢI QUAN ------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- Số: ........./TB-TTĐT ......., ngày ... tháng ... năm ..... THÔNG BÁO Về việc <hồ sơ đề nghị kết nối với Cổng thanh toán điện tử hải quan bảo đảm /không bảo đảm kết nối/bổ sung thông tin hồ sơ đề nghị kết nối với Cổng thanh toán điện tử hải quan> Căn cứ <Quy định của NHNN; Quy định về giao dịch điện tử; Quy định về thu, nộp NSNN; Quy định về quản lý thuế...hiện hành> Căn cứ văn bản đề nghị kết nối với Cổng thanh toán điện tử hải quan <số/ngày văn bản đề nghị, văn bản bổ sung thông tin> của <Tên ngân hàng/tổ chức> và hồ sơ, tài liệu chứng minh (nếu có) về việc đáp ứng các tiêu chuẩn kỹ thuật kết nối do Cục Hải quan công khai. Cơ quan hải quan thông báo cụ thể như sau: <1. Trường hợp hồ sơ bảo đảm kết nối> 1. Hồ sơ đề nghị kết nối của <Tên ngân hàng/tổ chức> với Cổng thanh toán điện tử hải quan bảo đảm yêu cầu về tiêu chuẩn kỹ thuật.",
+                    "diem": []
+                  },
+                  {
+                    "so": "2",
+                    "text": "Đề nghị <Tên ngân hàng/tổ chức> phối hợp với cơ quan hải quan để thực hiện thủ tục kết nối kỹ thuật theo quy định.",
+                    "diem": []
+                  },
+                  {
+                    "so": "3",
+                    "text": "Đầu mối của cơ quan hải quan thực hiện trao đổi, phối hợp: - Ông/Bà: - Chức vụ: - Địa chỉ thư điện tử: - Số điện thoại liên hệ: <2. Trường hợp hồ sơ không bảo đảm kết nối> 1. Hồ sơ đề nghị kết nối của <Tên ngân hàng/tổ chức> với Cổng thanh toán điện tử hải quan chưa bảo đảm yêu cầu về tiêu chuẩn kỹ thuật.",
+                    "diem": []
+                  },
+                  {
+                    "so": "2",
+                    "text": "Lý do cụ thể về việc chưa bảo đảm yêu cầu về tiêu chuẩn kỹ thuật:",
+                    "diem": []
+                  },
+                  {
+                    "so": "3",
+                    "text": "Trường hợp cần làm rõ thông tin, đề nghị <Tên ngân hàng/tổ chức> liên hệ trực tiếp với cơ quan hải quan theo <Địa chỉ thư điện tử, số điện thoại> để biết thêm thông tin chi tiết. <3. Trường hợp bổ sung thông tin> Trong quá trình kiểm tra hồ sơ đề nghị kết nối của <Tên ngân hàng/tổ chức> với Cổng thanh toán điện tử hải quan, để bảo đảm thông tin xác định điều kiện bảo đảm yêu cầu về tiêu chuẩn kỹ thuật kết nối, đề nghị đơn vị bổ sung một số thông tin như sau: <Danh mục nội dung cần bổ sung thông tin> Cơ quan hải quan thông báo để <Tên ngân hàng/tổ chức> biết và thực hiện./. Nơi nhận: - <Ngân hàng/Tổ chức>; - ..............................; - Lưu: ........ THỦ TRƯỞNG ĐƠN VỊ (Ký, ghi rõ họ tên, đóng dấu) Ghi chú: - Các nội dung ở trong dấu < > chỉ là ví dụ hoặc giải thích. Chọn trường hợp 1, 2 hoặc 3 theo kết quả xử lý. - Mẫu này được sử dụng cho cả trường hợp nộp hồ sơ trực tiếp, qua dịch vụ bưu chính và thực hiện thủ tục hành chính trên môi trường điện tử. Mẫu số: 03/BKĐC-NS (Ban hành kèm theo Thông tư số 192/2026/TT-BTC ngày 25 tháng 12 năm 2026 của Bộ trưởng Bộ Tài chính) NGÂN HÀNG/TỔ CHỨC…. --------------- BẢNG KÊ ĐỐI CHIẾU CHỨNG TỪ NỘP NGÂN SÁCH NHÀ NƯỚC Liên số: …….. Lưu tại …………………. Từ ngày ………….. đến ngày ………………. STT Chứng từ Tờ khai Mã số thuế Tên người nộp Mã KBNN Mã ngân hàng ủy nhiệm thu CH-TM Loại ngoại tệ Số tiền nguyên tệ Tỷ giá Số tiền VNĐ Sêri Số chứng từ Ngày hạch toán Ngày nộp thuế Số tờ khai Ngày tờ khai A Tài khoản thu NSNN: ..... Cộng tiểu mục .... Cộng TK B Tài khoản tạm thu: ..... Cộng tiểu mục .... Cộng TK C Tài khoản tạm giữ: Cộng tiểu mục .... Cộng TK Tổng cộng Tổng số tiền bằng chữ: ………………………………………………………… ………………………………………………………………………………….. NGÂN HÀNG/TỔ CHỨC… Mẫu số: 04/BKĐC-PHI (Ban hành kèm theo Thông tư số 192/2026/TT-BTC ngày 25 tháng 12 năm 2026 của Bộ trưởng Bộ Tài chính) NGÂN HÀNG/TỔ CHỨC… -------------- BẢNG KÊ ĐỐI CHIẾU CHỨNG TỪ NỘP PHÍ, LỆ PHÍ Liên số: ………. Lưu tại ................................... Từ ngày ………………. đến ngày ………………. STT Chứng từ Hồ sơ phí, lệ phí Mã số thuế Tên người nộp thuế Mã KBNN Mã ngân hàng phối hợp thu Loại phí, lệ phí Loại ngoại tệ Số tiền nguyên tệ Tỷ giá Số tiền VNĐ Ký hiệu chứng từ Số chứng từ Ngày Hạch toán Ngày nộp phí Số hồ sơ Ngày hồ sơ A Cơ quan quản lý tiền phí, lệ phí: ..... Cộng loại phí, lệ phí .... Cộng TK B Cơ quan quản lý tiền phí, lệ phí: ..... Cộng loại phí, lệ phí .... Cộng TK C Cơ quan quản lý tiền phí, lệ phí: Cộng loại phí, lệ phí .... Cộng TK Tổng cộng Tổng số tiền bằng chữ: …………………………………………………………………………………… …………………………………………………………………………………… NGÂN HÀNG/TỔ CHỨC…. Mẫu số: 05/ĐNTS (Ban hành kèm theo Thông tư số 192/2026/TT-BTC ngày 25 tháng 12 năm 2026 của Bộ trưởng Bộ Tài chính) NGÂN HÀNG/TỔ CHỨC/NGƯỜI NỘP THUẾ... ------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- Số: ........./VB-ĐN Về việc <đề nghị tra soát> ......., ngày ... tháng ... năm ..... Kính gửi: Cục Hải quan Căn cứ <Quy định của NHNN; Quy định về giao dịch điện tử; Quy định về thu, nộp NSNN; Quy định về quản lý thuế...hiện hành> <Tên ngân hàng/tổ chức/người nộp thuế> cung cấp hồ sơ tra soát, cụ thể: ………………………………………………………………………………….. ………………………………………………………………………………….. Bằng văn bản này, <Tên ngân hàng/tổ chức/người nộp thuế> đề nghị cơ quan hải quan thực hiện kiểm tra các tài liệu, hồ sơ gửi kèm theo để có thông báo cho chúng tôi về hồ sơ tra soát. <Tên ngân hàng/tổ chức/người nộp thuế> xin nhận lại kết quả theo thông tin: - Ông/Bà: - Chức vụ: - Địa chỉ: - Địa chỉ thư điện tử: - Số điện thoại liên hệ: <Tên ngân hàng/tổ chức/người nộp thuế> cam kết thông tin tại hồ sơ tra soát là đúng. Trân trọng./. Nơi nhận: - < Ngân hàng, tổ chức >; - Lưu: ........ NGÂN HÀNG/TỔ CHỨC/NGƯỜI NỘP THUẾ...... Ghi chú: - Các nội dung ở trong dấu <> chỉ là ví dụ hoặc giải thích. Chọn trường hợp 1 hoặc 2; - Mẫu này được sử dụng cho cả trường hợp nộp hồ sơ trực tiếp, qua dịch vụ bưu chính và thực hiện thủ tục hành chính trên môi trường điện tử. Mẫu số: 06/TBTS (Ban hành kèm theo Thông tư số 192/2026/TT-BTC ngày 25 tháng 12 năm 2026 của Bộ trưởng Bộ Tài chính) BỘ TÀI CHÍNH CỤC HẢI QUAN ------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- Số: ........./TBTS ......., ngày ... tháng ... năm ..... THÔNG BÁO Về việc <hồ sơ đề nghị tra soát, điều chỉnh chứng từ nộp ngân sách nhà nước trên Cổng thanh toán điện tử hải quan> Căn cứ <Quy định của NHNN; Quy định về giao dịch điện tử; Quy định về thu, nộp NSNN; Quy định về quản lý thuế...hiện hành> Căn cứ văn bản đề nghị tra soát <số/ngày văn bản đề nghị, văn bản bổ sung thông tin> của <Tên ngân hàng/tổ chức/người nộp thuế> và hồ sơ, tài liệu chứng minh (nếu có) về việc tra soát thông tin thu ngân sách nhà nước. Cơ quan hải quan thông báo cụ thể như sau: <1. Trường hợp hồ sơ đáp ứng yêu cầu tra soát> 1. Hồ sơ đề nghị tra soát, điều chỉnh chứng từ nộp ngân sách nhà nước của <Tên ngân hàng/tổ chức/người nộp thuế> với Cổng thanh toán điện tử hải quan đủ cơ sở để tra soát, điều chỉnh chứng từ nộp ngân sách nhà nước. <2. Trường hợp nội dung đề nghị điều chỉnh chứng từ chưa đủ cơ sở để điều chỉnh thông tin> 1. Hồ sơ đề nghị tra soát, điều chỉnh chứng từ của <Tên ngân hàng/tổ chức/người nộp thuế> với Cổng thanh toán điện tử hải quan chưa đủ cơ sở để điều chỉnh thông tin.",
+                    "diem": []
+                  },
+                  {
+                    "so": "2",
+                    "text": "Lý do cụ thể về việc chưa đủ cơ sở:",
+                    "diem": []
+                  },
+                  {
+                    "so": "3",
+                    "text": "Trường hợp cần làm rõ thông tin, đề nghị <Tên ngân hàng/tổ chức/người nộp thuế> liên hệ trực tiếp với cơ quan hải quan theo <Địa chỉ thư điện tử, số điện thoại> để biết thêm thông tin chi tiết. <3. Trường hợp bổ sung thông tin> Trong quá trình kiểm tra hồ sơ đề nghị tra soát, điều chỉnh chứng từ nộp ngân sách nhà nước của <Tên ngân hàng/tổ chức/người nộp thuế> với Cổng thanh toán điện tử hải quan, để bảo đảm giải quyết hồ sơ đề nghị tra soát, điều chỉnh chứng từ nộp ngân sách nhà nước, đề nghị đơn vị bổ sung một số thông tin như sau: <Danh mục nội dung cần bổ sung thông tin> Cơ quan hải quan thông báo để <Tên ngân hàng/tổ chức> biết và thực hiện./. Nơi nhận: - <Ngân hàng/Tổ chức>; - ..............................; - Lưu: ........ THỦ TRƯỞNG ĐƠN VỊ (Ký, ghi rõ họ tên, đóng dấu) Ghi chú: - Các nội dung ở trong dấu < > chỉ là ví dụ hoặc giải thích. Chọn trường hợp 1, 2 hoặc 3 theo kết quả xử lý. - Mẫu này được sử dụng cho cả trường hợp nộp hồ sơ trực tiếp, qua dịch vụ bưu chính và thực hiện thủ tục hành chính trên môi trường điện tử.",
+                    "diem": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "noiDungDayDu": true,
+      "quanHeHieuLuc": [],
+      "linhVuc": [
+        "Thuế GTGT"
+      ]
     }
   ],
   "rebuiltAt": "2026-10-01T10:20:42",
   "lastBackfill": "2026-12-07T13:04:23",
   "publishCheck": "2026-10-03T10:33:22",
-  "lastDailyUpdate": "2026-12-24T08:49:21"
+  "lastDailyUpdate": "2026-12-31T08:51:58"
 }
